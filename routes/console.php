@@ -1,7 +1,9 @@
 <?php
 
 use App\Models\BotEvent;
+use App\Models\LiveDemoWorkspace;
 use App\Models\User;
+use App\Services\LiveDemoCleanup;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Schedule;
 
@@ -19,6 +21,30 @@ Artisan::command('platform:create {email}', function () {
     $user->save();
     $this->info('Administrator created.');
 })->purpose('Create a trusted platform owner');
+
+Artisan::command('demo:logins', function () {
+    foreach (LiveDemoWorkspace::with('owner')->orderBy('industry')->get() as $row) {
+        $this->line($row->industry.'  '.$row->owner->email);
+    }
+})->purpose('List demo business emails');
+
+Artisan::command('demo:clear', function (LiveDemoCleanup $cleanup) {
+    $rows = LiveDemoWorkspace::orderBy('id')->get();
+    if ($rows->isEmpty()) {
+        $this->info('No demo workspaces.');
+
+        return 0;
+    }
+    $this->warn('This permanently deletes all data and uploads in '.$rows->count().' registered demo workspaces, including later edits.');
+    if ($this->ask('Type DELETE DEMOS to continue') !== 'DELETE DEMOS') {
+        return 1;
+    }
+    foreach ($rows as $row) {
+        $cleanup->remove($row);
+        $this->line('Removed demo '.$row->industry);
+    }
+    $this->info('Demo cleanup complete.');
+})->purpose('Remove registered demo workspaces and their dedicated logins');
 
 // Removes assistant analytics older than BotEvent::RETENTION_DAYS.
 Schedule::command('model:prune', ['--model' => [BotEvent::class]])->daily();

@@ -2,6 +2,8 @@
 
 namespace App\Models;
 
+use App\Services\LiveDemoCleanup;
+
 class LedgerEntry extends BusinessModel
 {
     public function account()
@@ -27,7 +29,7 @@ class LedgerEntry extends BusinessModel
     protected static function booted(): void
     {
         parent::booted();
-        static::deleting(fn () => abort(403));
+        static::deleting(fn ($entry) => abort_unless(LiveDemoCleanup::permits($entry), 403));
         static::updating(fn ($entry) => abort_if(array_diff(array_keys($entry->getDirty()), ['residual', 'updated_at']) !== [], 403));
     }
 

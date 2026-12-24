@@ -74,3 +74,6 @@ Each gate depends on verification of its predecessor. Unchecked items are outsta
 ## Digital Khata • 18 December 2026
 - [x] Added customer and vendor accounts, signed journal, allocations, credit limits, reversals, private evidence, invoice and stock receipt reconciliation, dashboard, daily balances, reminders, reports, documents and entitlement controls. The invoice collections workflow remains available.
 - [x] Validated locally on SQLite and Laragon MySQL. See TESTING.md, VERIFY_DIGITAL_KHATA.sql and DIGITAL_KHATA.md. No automatic historical import or live deployment. The existing release gates remain open.
+
+## Opt-in live market demo
+- [x] Added a separate LiveDemoSeeder, a registry of disposable workspaces and CLI commands for listing logins and confirmed cleanup. See TESTING.md. Production seeding and launch remain operator actions.

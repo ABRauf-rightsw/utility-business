@@ -113,3 +113,8 @@ Both suites passed 20 tests and 303 assertions each. Coverage includes metadata-
 ## Local cPanel archive preflight
 - Built utility-cpanel-20261224-142505.zip from an allowlist using the existing Vite build. The ZIP integrity check passed for 224 entries. Verified public/.htaccess, the front controller, artisan, Help Center data and every Vite manifest entry. The archive includes a blank-key .env.example and excludes .env, vendor, local databases, uploads, backups and test fixtures. Composer install is required on the server.
 - No remote changes. cPanel PHP/Apache, staging, email, production backup restoration and launch checks remain unverified.
+
+## Digital Khata migration recovery on MariaDB 10.11.11
+- Ran the first 17 migrations in an isolated database, then ran the previous Digital Khata migration. Reproduced error 1064 at DROP CHECK attachments_owner. Set a probe value in ledger_config, ran the patched migrate and db:seed, and verified the probe survived, the migration was recorded in batch 2 and 28 pages were seeded.
+- Confirmed attachments_ledger_owner rejected an evidence row without an owner (4025). In a second database all 18 migrations and seeding succeeded, followed by one-step rollback and reapplication.
+- Vite build and Pint passed. SQLite Khata suite passed (12 tests, 310 assertions). No live deployment or new MySQL server test.

@@ -9,6 +9,14 @@ return new class extends Migration
 {
     public function up(): void
     {
+        // MySQL and MariaDB commit the preceding DDL even if the final CHECK fails.
+        if (DB::getDriverName() === 'mysql' && Schema::hasColumn('attachments', 'ledger_entry_id')) {
+            $this->verifyResumePoint();
+            $this->constraint(true);
+
+            return;
+        }
+
         foreach (['tenants', 'subscription_plans'] as $table) {
             Schema::table($table, fn (Blueprint $t) => $t->json('ledger_access')->nullable());
         }
@@ -115,6 +123,27 @@ return new class extends Migration
         $this->constraint(true);
     }
 
+    private function verifyResumePoint(): void
+    {
+        foreach (['ledger_config', 'ledger_accounts', 'ledger_entries', 'ledger_allocations', 'ledger_reminders'] as $table) {
+            if (! Schema::hasTable($table)) {
+                throw new RuntimeException("Cannot resume Digital Khata. Missing table $table.");
+            }
+        }
+
+        $linked = collect(Schema::getForeignKeys('attachments'))->contains(fn (array $key) => $key['columns'] === ['tenant_id', 'ledger_entry_id']
+            && $key['foreign_table'] === 'ledger_entries'
+            && $key['foreign_columns'] === ['tenant_id', 'id']);
+        if (! $linked || ! Schema::hasIndex('attachments', ['tenant_id', 'ledger_entry_id'], 'unique')
+            || ! Schema::hasColumns('tenants', ['ledger_access', 'ledger_preferences'])
+            || ! Schema::hasColumn('subscription_plans', 'ledger_access')
+            || ! Schema::hasColumn('invoice_payments', 'reversed_at')
+            || ! Schema::hasIndex('invoice_payments', ['tenant_id', 'id'], 'unique')
+            || ! DB::table('ledger_config')->where('id', 1)->exists()) {
+            throw new RuntimeException('Cannot resume Digital Khata. Review the incomplete ledger schema.');
+        }
+    }
+
     private function constraint(bool $enabled): void
     {
         if (DB::getDriverName() !== 'mysql') {
@@ -124,7 +153,16 @@ return new class extends Migration
         $guard = $enabled ? 'ledger_entry_id IS NULL AND ' : '';
         $from = $enabled ? 'attachments_owner' : 'attachments_ledger_owner';
         $to = $enabled ? 'attachments_ledger_owner' : 'attachments_owner';
-        DB::statement("ALTER TABLE attachments DROP CHECK $from, ADD CONSTRAINT $to CHECK (($guard ((kind='logo' AND tenant_id IS NOT NULL AND product_id IS NULL AND post_id IS NULL) OR (kind='image' AND tenant_id IS NOT NULL AND product_id IS NOT NULL AND post_id IS NULL) OR (kind='cover' AND tenant_id IS NULL AND product_id IS NULL AND post_id IS NOT NULL))) $extra)");
+        $checks = DB::table('information_schema.TABLE_CONSTRAINTS')
+            ->where('TABLE_SCHEMA', DB::getDatabaseName())
+            ->where('TABLE_NAME', 'attachments')
+            ->where('CONSTRAINT_TYPE', 'CHECK')
+            ->pluck('CONSTRAINT_NAME');
+        if ($checks->contains($to) && ! $checks->contains($from)) {
+            return;
+        }
+        $drop = DB::connection()->isMaria() ? 'DROP CONSTRAINT' : 'DROP CHECK';
+        DB::statement("ALTER TABLE attachments $drop $from, ADD CONSTRAINT $to CHECK (($guard ((kind='logo' AND tenant_id IS NOT NULL AND product_id IS NULL AND post_id IS NULL) OR (kind='image' AND tenant_id IS NOT NULL AND product_id IS NOT NULL AND post_id IS NULL) OR (kind='cover' AND tenant_id IS NULL AND product_id IS NULL AND post_id IS NOT NULL))) $extra)");
     }
 
     public function down(): void

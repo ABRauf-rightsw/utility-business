@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /workspace/
+Disallow: /dashboard
+Disallow: /platform
+Disallow: /reset-password/
+Disallow: /verify-email
+Disallow: /support/
+Disallow: /help?q=
+
+Sitemap: https://utilitiestools.online/sitemap.xml

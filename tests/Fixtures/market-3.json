@@ -1,0 +1,1426 @@
+[
+ {
+  "industry": "Building materials",
+  "shop": "Ittefaq Building Supply",
+  "products": [
+   [
+    "Cement bag",
+    "1420",
+    "LOT-8101",
+    "5",
+    "Main",
+    "1"
+   ],
+   [
+    "Brick lot",
+    "17000",
+    "LOT-8102",
+    "10",
+    "Annex",
+    "2"
+   ],
+   [
+    "Sand trolley",
+    "11500",
+    "LOT-8103",
+    "2",
+    "Main",
+    "3"
+   ],
+   [
+    "Crush load",
+    "14800",
+    "LOT-8104",
+    "4",
+    "Annex",
+    "1"
+   ]
+  ]
+ },
+ {
+  "industry": "Timber",
+  "shop": "Kashmir Timber",
+  "products": [
+   [
+    "Pine plank",
+    "3200",
+    "7",
+    "Standard",
+    "200"
+   ],
+   [
+    "Plywood sheet",
+    "4800",
+    "12",
+    "Premium",
+    "150"
+   ],
+   [
+    "MDF sheet",
+    "3900",
+    "5",
+    "Custom",
+    "250"
+   ],
+   [
+    "Door frame",
+    "8700",
+    "10",
+    "Standard",
+    "100"
+   ]
+  ]
+ },
+ {
+  "industry": "Steel dealer",
+  "shop": "Indus Steel",
+  "products": [
+   [
+    "Steel rod bundle",
+    "28500",
+    "LOT-8301",
+    "5",
+    "Main",
+    "1"
+   ],
+   [
+    "Angle bar",
+    "2900",
+    "LOT-8302",
+    "10",
+    "Annex",
+    "2"
+   ],
+   [
+    "Sheet roll",
+    "17800",
+    "LOT-8303",
+    "2",
+    "Main",
+    "3"
+   ],
+   [
+    "Square pipe",
+    "3100",
+    "LOT-8304",
+    "4",
+    "Annex",
+    "1"
+   ]
+  ]
+ },
+ {
+  "industry": "Glass and aluminium",
+  "shop": "Crystal Aluminium",
+  "products": [
+   [
+    "Sliding window",
+    "14800",
+    "7",
+    "Standard",
+    "200"
+   ],
+   [
+    "Mirror panel",
+    "1750",
+    "12",
+    "Premium",
+    "150"
+   ],
+   [
+    "Glass shelf",
+    "1250",
+    "5",
+    "Custom",
+    "250"
+   ],
+   [
+    "Partition",
+    "23500",
+    "10",
+    "Standard",
+    "100"
+   ]
+  ]
+ },
+ {
+  "industry": "Welding shop",
+  "shop": "Pak Welding",
+  "products": [
+   [
+    "Iron gate",
+    "33000",
+    "7",
+    "Standard",
+    "200"
+   ],
+   [
+    "Window grille",
+    "8500",
+    "12",
+    "Premium",
+    "150"
+   ],
+   [
+    "Shelf frame",
+    "4200",
+    "5",
+    "Custom",
+    "250"
+   ],
+   [
+    "Railing",
+    "7400",
+    "10",
+    "Standard",
+    "100"
+   ]
+  ]
+ },
+ {
+  "industry": "Carpentry",
+  "shop": "Hunarmand Woodworks",
+  "products": [
+   [
+    "Cabinet",
+    "19500",
+    "7",
+    "Standard",
+    "200"
+   ],
+   [
+    "Door",
+    "21500",
+    "12",
+    "Premium",
+    "150"
+   ],
+   [
+    "Shoe rack",
+    "6500",
+    "5",
+    "Custom",
+    "250"
+   ],
+   [
+    "Bookshelf",
+    "8400",
+    "10",
+    "Standard",
+    "100"
+   ]
+  ]
+ },
+ {
+  "industry": "Home decor",
+  "shop": "Ghar Decor",
+  "products": [
+   [
+    "Cushion pair",
+    "1200",
+    "1008701",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Wall art",
+    "1900",
+    "1008702",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Vase",
+    "950",
+    "1008703",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Table lamp",
+    "2600",
+    "1008704",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Curtains",
+  "shop": "Parda House",
+  "products": [
+   [
+    "Linen curtain",
+    "850",
+    "36",
+    "Metre",
+    "DY-8801",
+    "#2e3c62"
+   ],
+   [
+    "Blackout cloth",
+    "1500",
+    "44",
+    "Yard",
+    "DY-8802",
+    "#d09651"
+   ],
+   [
+    "Sheer net",
+    "560",
+    "54",
+    "Metre",
+    "DY-8803",
+    "#b63356"
+   ],
+   [
+    "Velvet panel",
+    "1800",
+    "60",
+    "Yard",
+    "DY-8804",
+    "#1f8361"
+   ]
+  ]
+ },
+ {
+  "industry": "Car wash",
+  "shop": "Shine Auto Spa",
+  "products": [
+   [
+    "Exterior wash",
+    "650",
+    "45",
+    "Yes",
+    "Team 1"
+   ],
+   [
+    "Interior vacuum",
+    "450",
+    "60",
+    "Yes",
+    "Team 2"
+   ],
+   [
+    "Full detailing",
+    "8500",
+    "30",
+    "No",
+    "Team 3"
+   ],
+   [
+    "Polish",
+    "1950",
+    "90",
+    "Yes",
+    "Team 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Tyre shop",
+  "shop": "Road Grip",
+  "products": [
+   [
+    "Car tyre",
+    "15700",
+    "PK-9001",
+    "R-1",
+    "Piece"
+   ],
+   [
+    "Bike tyre",
+    "3500",
+    "PK-9002",
+    "R-2",
+    "Pair"
+   ],
+   [
+    "Inner tube",
+    "740",
+    "PK-9003",
+    "R-3",
+    "Set"
+   ],
+   [
+    "Valve",
+    "90",
+    "PK-9004",
+    "R-4",
+    "Pack"
+   ]
+  ]
+ },
+ {
+  "industry": "Oil change",
+  "shop": "Engine Care",
+  "products": [
+   [
+    "Oil service",
+    "1300",
+    "60",
+    "Bay 1",
+    "No",
+    "7"
+   ],
+   [
+    "Filter fitting",
+    "380",
+    "45",
+    "Bay 2",
+    "No",
+    "14"
+   ],
+   [
+    "Coolant flush",
+    "1400",
+    "30",
+    "Bay 3",
+    "No",
+    "0"
+   ],
+   [
+    "Fluid check",
+    "450",
+    "90",
+    "Bay 4",
+    "No",
+    "15"
+   ]
+  ]
+ },
+ {
+  "industry": "Bike repair",
+  "shop": "Two Wheel Workshop",
+  "products": [
+   [
+    "Chain adjustment",
+    "270",
+    "60",
+    "Bay 1",
+    "No",
+    "7"
+   ],
+   [
+    "Tune up",
+    "780",
+    "45",
+    "Bay 2",
+    "No",
+    "14"
+   ],
+   [
+    "Clutch fitting",
+    "510",
+    "30",
+    "Bay 3",
+    "No",
+    "0"
+   ],
+   [
+    "Wheel alignment",
+    "390",
+    "90",
+    "Bay 4",
+    "No",
+    "15"
+   ]
+  ]
+ },
+ {
+  "industry": "Bicycle shop",
+  "shop": "Cycle City",
+  "products": [
+   [
+    "Mountain bike",
+    "28500",
+    "2026",
+    "CH-9301",
+    "New",
+    "White"
+   ],
+   [
+    "City bicycle",
+    "18600",
+    "2025",
+    "CH-9302",
+    "Used",
+    "Black"
+   ],
+   [
+    "Kids cycle",
+    "11000",
+    "2024",
+    "CH-9303",
+    "New",
+    "Blue"
+   ],
+   [
+    "Folding bike",
+    "34900",
+    "2026",
+    "CH-9304",
+    "Used",
+    "Silver"
+   ]
+  ]
+ },
+ {
+  "industry": "Car rental",
+  "shop": "Safar Rent A Car",
+  "products": [
+   [
+    "Hatchback",
+    "4500",
+    "2000",
+    "Day",
+    "Yes",
+    "R-9401"
+   ],
+   [
+    "Sedan",
+    "6500",
+    "3500",
+    "Night",
+    "No",
+    "R-9402"
+   ],
+   [
+    "SUV",
+    "14000",
+    "1800",
+    "Week",
+    "Yes",
+    "R-9403"
+   ],
+   [
+    "Van",
+    "9500",
+    "1000",
+    "Day",
+    "Yes",
+    "R-9404"
+   ]
+  ]
+ },
+ {
+  "industry": "Courier",
+  "shop": "Tez Courier",
+  "products": [
+   [
+    "Document envelope",
+    "220",
+    "Local",
+    "1",
+    "Yes"
+   ],
+   [
+    "Small parcel",
+    "330",
+    "City",
+    "2",
+    "No"
+   ],
+   [
+    "Express parcel",
+    "590",
+    "Intercity",
+    "1",
+    "Yes"
+   ],
+   [
+    "Bulk shipment",
+    "1200",
+    "Local",
+    "3",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Transport",
+  "shop": "Punjab Movers",
+  "products": [
+   [
+    "Mini truck",
+    "3500",
+    "Local",
+    "1",
+    "Yes"
+   ],
+   [
+    "Full truck",
+    "14900",
+    "City",
+    "2",
+    "No"
+   ],
+   [
+    "Local pickup",
+    "2300",
+    "Intercity",
+    "1",
+    "Yes"
+   ],
+   [
+    "Furniture move",
+    "7500",
+    "Local",
+    "3",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Printing press",
+  "shop": "Iqbal Printers",
+  "products": [
+   [
+    "Visiting cards",
+    "1600",
+    "100",
+    "Gloss",
+    "1"
+   ],
+   [
+    "Letterheads",
+    "2200",
+    "250",
+    "Matte",
+    "2"
+   ],
+   [
+    "Brochures",
+    "4800",
+    "500",
+    "Standard",
+    "3"
+   ],
+   [
+    "Receipt books",
+    "2600",
+    "50",
+    "Gloss",
+    "2"
+   ]
+  ]
+ },
+ {
+  "industry": "Photocopy shop",
+  "shop": "Campus Copy",
+  "products": [
+   [
+    "Black and white copy",
+    "10",
+    "100",
+    "Gloss",
+    "1"
+   ],
+   [
+    "Color copy",
+    "40",
+    "250",
+    "Matte",
+    "2"
+   ],
+   [
+    "Lamination",
+    "90",
+    "500",
+    "Standard",
+    "3"
+   ],
+   [
+    "Spiral binding",
+    "160",
+    "50",
+    "Gloss",
+    "2"
+   ]
+  ]
+ },
+ {
+  "industry": "Sign boards",
+  "shop": "Neon Signs",
+  "products": [
+   [
+    "Flex banner",
+    "1700",
+    "100",
+    "Gloss",
+    "1"
+   ],
+   [
+    "Shop board",
+    "13500",
+    "250",
+    "Matte",
+    "2"
+   ],
+   [
+    "Vinyl lettering",
+    "2400",
+    "500",
+    "Standard",
+    "3"
+   ],
+   [
+    "Acrylic plate",
+    "1800",
+    "50",
+    "Gloss",
+    "2"
+   ]
+  ]
+ },
+ {
+  "industry": "Photo studio",
+  "shop": "Tasveer Studio",
+  "products": [
+   [
+    "Portrait session",
+    "2800",
+    "25",
+    "100",
+    "09:00"
+   ],
+   [
+    "Wedding stills",
+    "32000",
+    "30",
+    "250",
+    "16:30"
+   ],
+   [
+    "Album package",
+    "17500",
+    "20",
+    "60",
+    "12:00"
+   ],
+   [
+    "Product shoot",
+    "6500",
+    "35",
+    "150",
+    "18:00"
+   ]
+  ]
+ },
+ {
+  "industry": "Wedding hall",
+  "shop": "Mehfil Hall",
+  "products": [
+   [
+    "Day booking",
+    "65000",
+    "25",
+    "100",
+    "09:00"
+   ],
+   [
+    "Evening booking",
+    "90000",
+    "30",
+    "250",
+    "16:30"
+   ],
+   [
+    "Stage setup",
+    "22500",
+    "20",
+    "60",
+    "12:00"
+   ],
+   [
+    "Sound package",
+    "8000",
+    "35",
+    "150",
+    "18:00"
+   ]
+  ]
+ },
+ {
+  "industry": "Event decor",
+  "shop": "Jashan Events",
+  "products": [
+   [
+    "Mehndi stage",
+    "28000",
+    "25",
+    "100",
+    "09:00"
+   ],
+   [
+    "Balloon setup",
+    "4800",
+    "30",
+    "250",
+    "16:30"
+   ],
+   [
+    "Flower wall",
+    "12500",
+    "20",
+    "60",
+    "12:00"
+   ],
+   [
+    "Lighting package",
+    "9500",
+    "35",
+    "150",
+    "18:00"
+   ]
+  ]
+ },
+ {
+  "industry": "Tent service",
+  "shop": "Rahim Tent House",
+  "products": [
+   [
+    "Canopy",
+    "3800",
+    "2000",
+    "Day",
+    "Yes",
+    "R-10301"
+   ],
+   [
+    "Chair cover",
+    "40",
+    "3500",
+    "Night",
+    "No",
+    "R-10302"
+   ],
+   [
+    "Dining set",
+    "650",
+    "1800",
+    "Week",
+    "Yes",
+    "R-10303"
+   ],
+   [
+    "Floor carpet",
+    "900",
+    "1000",
+    "Day",
+    "Yes",
+    "R-10304"
+   ]
+  ]
+ },
+ {
+  "industry": "Laundry",
+  "shop": "Clean Clothes",
+  "products": [
+   [
+    "Shirt wash",
+    "140",
+    "45",
+    "Yes",
+    "Team 1"
+   ],
+   [
+    "Suit cleaning",
+    "790",
+    "60",
+    "Yes",
+    "Team 2"
+   ],
+   [
+    "Blanket wash",
+    "550",
+    "30",
+    "No",
+    "Team 3"
+   ],
+   [
+    "Steam press",
+    "95",
+    "90",
+    "Yes",
+    "Team 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Tuition academy",
+  "shop": "Ilm Academy",
+  "products": [
+   [
+    "Class 9 mathematics",
+    "3200",
+    "10:00",
+    "16",
+    "Weekdays",
+    "Yes"
+   ],
+   [
+    "FSc physics",
+    "4500",
+    "14:30",
+    "24",
+    "Weekend",
+    "Yes"
+   ],
+   [
+    "English speaking",
+    "3900",
+    "17:00",
+    "12",
+    "Daily",
+    "No"
+   ],
+   [
+    "Entry test prep",
+    "7200",
+    "18:30",
+    "20",
+    "Weekdays",
+    "Yes"
+   ]
+  ]
+ },
+ {
+  "industry": "Driving school",
+  "shop": "Safe Drive",
+  "products": [
+   [
+    "Manual basics",
+    "12000",
+    "10:00",
+    "16",
+    "Weekdays",
+    "Yes"
+   ],
+   [
+    "Automatic course",
+    "15500",
+    "14:30",
+    "24",
+    "Weekend",
+    "Yes"
+   ],
+   [
+    "Refresher",
+    "5900",
+    "17:00",
+    "12",
+    "Daily",
+    "No"
+   ],
+   [
+    "Weekend practice",
+    "8200",
+    "18:30",
+    "20",
+    "Weekdays",
+    "Yes"
+   ]
+  ]
+ },
+ {
+  "industry": "Gym",
+  "shop": "Fit Club",
+  "products": [
+   [
+    "Monthly membership",
+    "3500",
+    "10:00",
+    "16",
+    "Weekdays",
+    "Yes"
+   ],
+   [
+    "Personal training",
+    "9500",
+    "14:30",
+    "24",
+    "Weekend",
+    "Yes"
+   ],
+   [
+    "Yoga group",
+    "4200",
+    "17:00",
+    "12",
+    "Daily",
+    "No"
+   ],
+   [
+    "Cardio plan",
+    "3100",
+    "18:30",
+    "20",
+    "Weekdays",
+    "Yes"
+   ]
+  ]
+ },
+ {
+  "industry": "Hostel",
+  "shop": "Student Lodge",
+  "products": [
+   [
+    "Single room",
+    "2200",
+    "2000",
+    "Day",
+    "Yes",
+    "R-10801"
+   ],
+   [
+    "Shared bed",
+    "850",
+    "3500",
+    "Night",
+    "No",
+    "R-10802"
+   ],
+   [
+    "Guest room",
+    "2800",
+    "1800",
+    "Week",
+    "Yes",
+    "R-10803"
+   ],
+   [
+    "Locker",
+    "120",
+    "1000",
+    "Day",
+    "Yes",
+    "R-10804"
+   ]
+  ]
+ },
+ {
+  "industry": "Guest house",
+  "shop": "Hill View Inn",
+  "products": [
+   [
+    "Standard room",
+    "4200",
+    "2000",
+    "Day",
+    "Yes",
+    "R-10901"
+   ],
+   [
+    "Family room",
+    "6900",
+    "3500",
+    "Night",
+    "No",
+    "R-10902"
+   ],
+   [
+    "Deluxe suite",
+    "9500",
+    "1800",
+    "Week",
+    "Yes",
+    "R-10903"
+   ],
+   [
+    "Extra bed",
+    "1200",
+    "1000",
+    "Day",
+    "Yes",
+    "R-10904"
+   ]
+  ]
+ },
+ {
+  "industry": "Travel agency",
+  "shop": "Watan Tours",
+  "products": [
+   [
+    "City tour",
+    "2900",
+    "45",
+    "Yes",
+    "Team 1"
+   ],
+   [
+    "Hill station trip",
+    "12800",
+    "60",
+    "Yes",
+    "Team 2"
+   ],
+   [
+    "Hotel booking fee",
+    "900",
+    "30",
+    "No",
+    "Team 3"
+   ],
+   [
+    "Airport pickup",
+    "2400",
+    "90",
+    "Yes",
+    "Team 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Plant nursery",
+  "shop": "Bagh Nursery",
+  "products": [
+   [
+    "Rose plant",
+    "390",
+    "AG-11101",
+    "8",
+    "Shed 1"
+   ],
+   [
+    "Jasmine pot",
+    "460",
+    "AG-11102",
+    "12",
+    "Shed 2"
+   ],
+   [
+    "Mango sapling",
+    "750",
+    "AG-11103",
+    "10",
+    "Shed 3"
+   ],
+   [
+    "Potting mix",
+    "280",
+    "AG-11104",
+    "4",
+    "Shed 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Animal feed",
+  "shop": "Zamindar Feed",
+  "products": [
+   [
+    "Cattle feed bag",
+    "3700",
+    "AG-11201",
+    "8",
+    "Shed 1"
+   ],
+   [
+    "Hay bundle",
+    "490",
+    "AG-11202",
+    "12",
+    "Shed 2"
+   ],
+   [
+    "Bran sack",
+    "1450",
+    "AG-11203",
+    "10",
+    "Shed 3"
+   ],
+   [
+    "Poultry feed",
+    "5400",
+    "AG-11204",
+    "4",
+    "Shed 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Seed supplier",
+  "shop": "Punjab Seeds",
+  "products": [
+   [
+    "Tomato seed",
+    "460",
+    "AG-11301",
+    "8",
+    "Shed 1"
+   ],
+   [
+    "Cucumber seed",
+    "390",
+    "AG-11302",
+    "12",
+    "Shed 2"
+   ],
+   [
+    "Maize seed",
+    "1750",
+    "AG-11303",
+    "10",
+    "Shed 3"
+   ],
+   [
+    "Spinach seed",
+    "180",
+    "AG-11304",
+    "4",
+    "Shed 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Pet supplies",
+  "shop": "Paws Corner",
+  "products": [
+   [
+    "Cat food",
+    "1850",
+    "10011401",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Pet bowl",
+    "440",
+    "10011402",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Litter bag",
+    "1200",
+    "10011403",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Leash",
+    "680",
+    "10011404",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Crockery",
+  "shop": "Kitchen House",
+  "products": [
+   [
+    "Tea set",
+    "3500",
+    "10011501",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Dinner set",
+    "8800",
+    "10011502",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Serving dish",
+    "990",
+    "10011503",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Glass pack",
+    "760",
+    "10011504",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Packaging",
+  "shop": "Pack Point",
+  "products": [
+   [
+    "Kraft box bundle",
+    "950",
+    "LOT-11601",
+    "5",
+    "Main",
+    "1"
+   ],
+   [
+    "Paper bag pack",
+    "670",
+    "LOT-11602",
+    "10",
+    "Annex",
+    "2"
+   ],
+   [
+    "Packing tape carton",
+    "2400",
+    "LOT-11603",
+    "2",
+    "Main",
+    "3"
+   ],
+   [
+    "Label roll",
+    "690",
+    "LOT-11604",
+    "4",
+    "Annex",
+    "1"
+   ]
+  ]
+ },
+ {
+  "industry": "Scrap dealer",
+  "shop": "Kabari Market",
+  "products": [
+   [
+    "Iron scrap",
+    "145",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-11701"
+   ],
+   [
+    "Copper scrap",
+    "2150",
+    "crate",
+    "B",
+    "2026-12-16",
+    "M-11702"
+   ],
+   [
+    "Used paper",
+    "55",
+    "dozen",
+    "Mixed",
+    "2026-12-16",
+    "M-11703"
+   ],
+   [
+    "Aluminium scrap",
+    "390",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-11704"
+   ]
+  ]
+ },
+ {
+  "industry": "Internet café",
+  "shop": "Net Point",
+  "products": [
+   [
+    "Computer hour",
+    "110",
+    "45",
+    "Yes",
+    "Team 1"
+   ],
+   [
+    "Online application",
+    "320",
+    "60",
+    "Yes",
+    "Team 2"
+   ],
+   [
+    "Document scan",
+    "60",
+    "30",
+    "No",
+    "Team 3"
+   ],
+   [
+    "Typing page",
+    "150",
+    "90",
+    "Yes",
+    "Team 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Digital design",
+  "shop": "Pixel Studio",
+  "products": [
+   [
+    "Logo design",
+    "5900",
+    "Website",
+    "2",
+    "Yes",
+    "WEB-11901"
+   ],
+   [
+    "Social post",
+    "950",
+    "Marketplace",
+    "3",
+    "Yes",
+    "WEB-11902"
+   ],
+   [
+    "Menu layout",
+    "3400",
+    "Social",
+    "1",
+    "Yes",
+    "WEB-11903"
+   ],
+   [
+    "Brand kit",
+    "16500",
+    "Website",
+    "4",
+    "Yes",
+    "WEB-11904"
+   ]
+  ]
+ },
+ {
+  "industry": "Handicrafts",
+  "shop": "Sindh Crafts",
+  "products": [
+   [
+    "Ajrak wall art",
+    "2700",
+    "7",
+    "Standard",
+    "200"
+   ],
+   [
+    "Painted pot",
+    "1300",
+    "12",
+    "Premium",
+    "150"
+   ],
+   [
+    "Woven basket",
+    "950",
+    "5",
+    "Custom",
+    "250"
+   ],
+   [
+    "Wooden tray",
+    "1850",
+    "10",
+    "Standard",
+    "100"
+   ]
+  ]
+ }
+]

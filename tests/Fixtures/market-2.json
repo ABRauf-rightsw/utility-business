@@ -1,0 +1,1430 @@
+[
+ {
+  "industry": "Rice dealer",
+  "shop": "Hafiz Rice Traders",
+  "products": [
+   [
+    "Super kernel sack",
+    "9200",
+    "LOT-4101",
+    "5",
+    "Main",
+    "1"
+   ],
+   [
+    "Sella sack",
+    "8400",
+    "LOT-4102",
+    "10",
+    "Annex",
+    "2"
+   ],
+   [
+    "Broken rice sack",
+    "4700",
+    "LOT-4103",
+    "2",
+    "Main",
+    "3"
+   ],
+   [
+    "Brown rice sack",
+    "8800",
+    "LOT-4104",
+    "4",
+    "Annex",
+    "1"
+   ]
+  ]
+ },
+ {
+  "industry": "Sweet shop",
+  "shop": "Rehmat Sweets",
+  "products": [
+   [
+    "Gulab jamun",
+    "1250",
+    "F-4201",
+    "2026-12-16",
+    "2026-12-18",
+    "Yes"
+   ],
+   [
+    "Barfi",
+    "1490",
+    "F-4202",
+    "2026-12-16",
+    "2026-12-20",
+    "No"
+   ],
+   [
+    "Jalebi",
+    "740",
+    "F-4203",
+    "2026-12-16",
+    "2026-12-19",
+    "Yes"
+   ],
+   [
+    "Ras malai",
+    "260",
+    "F-4204",
+    "2026-12-16",
+    "2026-12-22",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Tea stall",
+  "shop": "Chai Adda",
+  "products": [
+   [
+    "Doodh patti",
+    "100",
+    "25",
+    "Dine-in",
+    "Yes",
+    "Counter 1"
+   ],
+   [
+    "Kashmiri chai",
+    "160",
+    "15",
+    "Takeaway",
+    "Yes",
+    "Counter 2"
+   ],
+   [
+    "Green tea",
+    "70",
+    "20",
+    "Both",
+    "Yes",
+    "Counter 3"
+   ],
+   [
+    "Paratha",
+    "90",
+    "10",
+    "Dine-in",
+    "Yes",
+    "Counter 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Juice bar",
+  "shop": "Fresh Sips",
+  "products": [
+   [
+    "Mango shake",
+    "270",
+    "25",
+    "Dine-in",
+    "Yes",
+    "Counter 1"
+   ],
+   [
+    "Sugarcane juice",
+    "130",
+    "15",
+    "Takeaway",
+    "Yes",
+    "Counter 2"
+   ],
+   [
+    "Mint lemonade",
+    "210",
+    "20",
+    "Both",
+    "Yes",
+    "Counter 3"
+   ],
+   [
+    "Orange juice",
+    "290",
+    "10",
+    "Dine-in",
+    "Yes",
+    "Counter 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Fast food",
+  "shop": "Gali Burger",
+  "products": [
+   [
+    "Zinger burger",
+    "510",
+    "25",
+    "Dine-in",
+    "Yes",
+    "Counter 1"
+   ],
+   [
+    "Loaded fries",
+    "390",
+    "15",
+    "Takeaway",
+    "Yes",
+    "Counter 2"
+   ],
+   [
+    "Chicken wrap",
+    "320",
+    "20",
+    "Both",
+    "Yes",
+    "Counter 3"
+   ],
+   [
+    "Beef burger",
+    "620",
+    "10",
+    "Dine-in",
+    "Yes",
+    "Counter 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Pizza shop",
+  "shop": "Oven Street",
+  "products": [
+   [
+    "Fajita pizza",
+    "1450",
+    "25",
+    "Dine-in",
+    "Yes",
+    "Counter 1"
+   ],
+   [
+    "Cheese pizza",
+    "1090",
+    "15",
+    "Takeaway",
+    "Yes",
+    "Counter 2"
+   ],
+   [
+    "Garlic bread",
+    "320",
+    "20",
+    "Both",
+    "Yes",
+    "Counter 3"
+   ],
+   [
+    "Chicken tikka pizza",
+    "1590",
+    "10",
+    "Dine-in",
+    "Yes",
+    "Counter 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Ice cream",
+  "shop": "Kulfi Corner",
+  "products": [
+   [
+    "Pista kulfi",
+    "150",
+    "25",
+    "Dine-in",
+    "Yes",
+    "Counter 1"
+   ],
+   [
+    "Falooda",
+    "340",
+    "15",
+    "Takeaway",
+    "Yes",
+    "Counter 2"
+   ],
+   [
+    "Vanilla scoop",
+    "190",
+    "20",
+    "Both",
+    "Yes",
+    "Counter 3"
+   ],
+   [
+    "Mango cup",
+    "210",
+    "10",
+    "Dine-in",
+    "Yes",
+    "Counter 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Tandoor",
+  "shop": "Garam Naan",
+  "products": [
+   [
+    "Roti",
+    "20",
+    "25",
+    "Dine-in",
+    "Yes",
+    "Counter 1"
+   ],
+   [
+    "Plain naan",
+    "30",
+    "15",
+    "Takeaway",
+    "Yes",
+    "Counter 2"
+   ],
+   [
+    "Til naan",
+    "60",
+    "20",
+    "Both",
+    "Yes",
+    "Counter 3"
+   ],
+   [
+    "Aloo naan",
+    "140",
+    "10",
+    "Dine-in",
+    "Yes",
+    "Counter 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Catering",
+  "shop": "Dawat Catering",
+  "products": [
+   [
+    "Biryani buffet",
+    "890",
+    "25",
+    "100",
+    "09:00"
+   ],
+   [
+    "BBQ dinner",
+    "1490",
+    "30",
+    "250",
+    "16:30"
+   ],
+   [
+    "Tea service",
+    "390",
+    "20",
+    "60",
+    "12:00"
+   ],
+   [
+    "Dessert counter",
+    "320",
+    "35",
+    "150",
+    "18:00"
+   ]
+  ]
+ },
+ {
+  "industry": "Home kitchen",
+  "shop": "Ghar Ka Khana",
+  "products": [
+   [
+    "Lunch box",
+    "390",
+    "25",
+    "Dine-in",
+    "Yes",
+    "Counter 1"
+   ],
+   [
+    "Chicken pulao",
+    "440",
+    "15",
+    "Takeaway",
+    "Yes",
+    "Counter 2"
+   ],
+   [
+    "Aloo keema",
+    "380",
+    "20",
+    "Both",
+    "Yes",
+    "Counter 3"
+   ],
+   [
+    "Daal chawal",
+    "280",
+    "10",
+    "Dine-in",
+    "Yes",
+    "Counter 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Frozen food",
+  "shop": "Quick Bites",
+  "products": [
+   [
+    "Samosa pack",
+    "450",
+    "F-5101",
+    "2026-12-16",
+    "2026-12-18",
+    "Yes"
+   ],
+   [
+    "Chicken nuggets",
+    "830",
+    "F-5102",
+    "2026-12-16",
+    "2026-12-20",
+    "No"
+   ],
+   [
+    "Kebab pack",
+    "660",
+    "F-5103",
+    "2026-12-16",
+    "2026-12-19",
+    "Yes"
+   ],
+   [
+    "Spring rolls",
+    "490",
+    "F-5104",
+    "2026-12-16",
+    "2026-12-22",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Water delivery",
+  "shop": "Saaf Water",
+  "products": [
+   [
+    "19 litre refill",
+    "150",
+    "Local",
+    "1",
+    "Yes"
+   ],
+   [
+    "Small bottle case",
+    "580",
+    "City",
+    "2",
+    "No"
+   ],
+   [
+    "Dispenser delivery",
+    "350",
+    "Intercity",
+    "1",
+    "Yes"
+   ],
+   [
+    "Bottle deposit",
+    "1200",
+    "Local",
+    "3",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Optical store",
+  "shop": "Nazar Optics",
+  "products": [
+   [
+    "Metal frame",
+    "2300",
+    "1005301",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Plastic frame",
+    "1400",
+    "1005302",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Sunglasses",
+    "2800",
+    "1005303",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Lens case",
+    "290",
+    "1005304",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Cosmetics",
+  "shop": "Husn Cosmetics",
+  "products": [
+   [
+    "Lip tint",
+    "890",
+    "1005401",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Face powder",
+    "740",
+    "1005402",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Brush set",
+    "1290",
+    "1005403",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Nail polish",
+    "320",
+    "1005404",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Perfume store",
+  "shop": "Khushbu Attar",
+  "products": [
+   [
+    "Rose attar",
+    "890",
+    "1005501",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Oud blend",
+    "1900",
+    "1005502",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Musk roll-on",
+    "650",
+    "1005503",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Gift set",
+    "2400",
+    "1005504",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Fabric shop",
+  "shop": "Faisalabad Fabrics",
+  "products": [
+   [
+    "Cotton lawn",
+    "390",
+    "36",
+    "Metre",
+    "DY-5601",
+    "#2e3c62"
+   ],
+   [
+    "Khaddar",
+    "620",
+    "44",
+    "Yard",
+    "DY-5602",
+    "#d09651"
+   ],
+   [
+    "Wash and wear",
+    "540",
+    "54",
+    "Metre",
+    "DY-5603",
+    "#b63356"
+   ],
+   [
+    "Printed linen",
+    "490",
+    "60",
+    "Yard",
+    "DY-5604",
+    "#1f8361"
+   ]
+  ]
+ },
+ {
+  "industry": "Bridal wear",
+  "shop": "Dulhan Studio",
+  "products": [
+   [
+    "Lehenga",
+    "45000",
+    "S",
+    "#293766",
+    "Summer"
+   ],
+   [
+    "Gharara",
+    "29000",
+    "M",
+    "#446756",
+    "Winter"
+   ],
+   [
+    "Bridal dupatta",
+    "12500",
+    "L",
+    "#c3a764",
+    "All year"
+   ],
+   [
+    "Mehndi dress",
+    "18500",
+    "XL",
+    "#7f3750",
+    "Summer"
+   ]
+  ]
+ },
+ {
+  "industry": "Embroidery",
+  "shop": "Resham Embroidery",
+  "products": [
+   [
+    "Neck panel",
+    "780",
+    "5",
+    "Yes",
+    "T-5801"
+   ],
+   [
+    "Sleeve set",
+    "920",
+    "7",
+    "Yes",
+    "T-5802"
+   ],
+   [
+    "Dupatta border",
+    "2200",
+    "1",
+    "No",
+    "T-5803"
+   ],
+   [
+    "Logo stitching",
+    "350",
+    "4",
+    "Yes",
+    "T-5804"
+   ]
+  ]
+ },
+ {
+  "industry": "School uniform",
+  "shop": "Taleem Uniforms",
+  "products": [
+   [
+    "White shirt",
+    "990",
+    "S",
+    "#293766",
+    "Summer"
+   ],
+   [
+    "Grey trousers",
+    "1190",
+    "M",
+    "#446756",
+    "Winter"
+   ],
+   [
+    "Winter blazer",
+    "3200",
+    "L",
+    "#c3a764",
+    "All year"
+   ],
+   [
+    "School sweater",
+    "1450",
+    "XL",
+    "#7f3750",
+    "Summer"
+   ]
+  ]
+ },
+ {
+  "industry": "Hosiery",
+  "shop": "Ludhiana Hosiery",
+  "products": [
+   [
+    "Cotton socks",
+    "190",
+    "S",
+    "#293766",
+    "Summer"
+   ],
+   [
+    "Sports socks",
+    "290",
+    "M",
+    "#446756",
+    "Winter"
+   ],
+   [
+    "Vest",
+    "430",
+    "L",
+    "#c3a764",
+    "All year"
+   ],
+   [
+    "Thermal shirt",
+    "920",
+    "XL",
+    "#7f3750",
+    "Summer"
+   ]
+  ]
+ },
+ {
+  "industry": "Bags and luggage",
+  "shop": "Safar Bags",
+  "products": [
+   [
+    "Cabin trolley",
+    "7800",
+    "1006101",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Laptop bag",
+    "2600",
+    "1006102",
+    "Row 2",
+    "10"
+   ],
+   [
+    "School bag",
+    "1600",
+    "1006103",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Wallet",
+    "790",
+    "1006104",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Watches",
+  "shop": "Time Centre",
+  "products": [
+   [
+    "Analog watch",
+    "3200",
+    "SN-6201",
+    "12",
+    "Yes"
+   ],
+   [
+    "Digital watch",
+    "1900",
+    "SN-6202",
+    "6",
+    "No"
+   ],
+   [
+    "Smart band",
+    "4800",
+    "SN-6203",
+    "12",
+    "Yes"
+   ],
+   [
+    "Wall clock",
+    "1300",
+    "SN-6204",
+    "3",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Toys",
+  "shop": "Bachpan Toys",
+  "products": [
+   [
+    "Block set",
+    "1450",
+    "1006301",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Toy car",
+    "490",
+    "1006302",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Doll house",
+    "2950",
+    "1006303",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Board game",
+    "1100",
+    "1006304",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Gift shop",
+  "shop": "Tohfa Gallery",
+  "products": [
+   [
+    "Gift hamper",
+    "2500",
+    "1006401",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Photo frame",
+    "790",
+    "1006402",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Greeting card",
+    "150",
+    "1006403",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Gift box",
+    "320",
+    "1006404",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Flower shop",
+  "shop": "Gul Florist",
+  "products": [
+   [
+    "Rose bouquet",
+    "1400",
+    "F-6501",
+    "2026-12-16",
+    "2026-12-18",
+    "Yes"
+   ],
+   [
+    "Jasmine garland",
+    "340",
+    "F-6502",
+    "2026-12-16",
+    "2026-12-20",
+    "No"
+   ],
+   [
+    "Mixed basket",
+    "2700",
+    "F-6503",
+    "2026-12-16",
+    "2026-12-19",
+    "Yes"
+   ],
+   [
+    "Flower crown",
+    "550",
+    "F-6504",
+    "2026-12-16",
+    "2026-12-22",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Sports goods",
+  "shop": "Sialkot Sports",
+  "products": [
+   [
+    "Cricket bat",
+    "5900",
+    "1006601",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Football",
+    "1850",
+    "1006602",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Tennis ball",
+    "280",
+    "1006603",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Wicket set",
+    "1600",
+    "1006604",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Computer shop",
+  "shop": "Tech Plaza",
+  "products": [
+   [
+    "Laptop",
+    "89000",
+    "SN-6701",
+    "12",
+    "Yes"
+   ],
+   [
+    "SSD drive",
+    "9500",
+    "SN-6702",
+    "6",
+    "No"
+   ],
+   [
+    "Monitor",
+    "22700",
+    "SN-6703",
+    "12",
+    "Yes"
+   ],
+   [
+    "Keyboard",
+    "1450",
+    "SN-6704",
+    "3",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Mobile accessories",
+  "shop": "Connect Accessories",
+  "products": [
+   [
+    "USB cable",
+    "540",
+    "SN-6801",
+    "12",
+    "Yes"
+   ],
+   [
+    "Power bank",
+    "3200",
+    "SN-6802",
+    "6",
+    "No"
+   ],
+   [
+    "Charger",
+    "1490",
+    "SN-6803",
+    "12",
+    "Yes"
+   ],
+   [
+    "Earbuds",
+    "2200",
+    "SN-6804",
+    "3",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Mobile repair",
+  "shop": "Phone Care",
+  "products": [
+   [
+    "Screen replacement",
+    "5500",
+    "60",
+    "Bay 1",
+    "No",
+    "7"
+   ],
+   [
+    "Battery fitting",
+    "1500",
+    "45",
+    "Bay 2",
+    "No",
+    "14"
+   ],
+   [
+    "Charging port",
+    "1200",
+    "30",
+    "Bay 3",
+    "No",
+    "0"
+   ],
+   [
+    "Speaker service",
+    "650",
+    "90",
+    "Bay 4",
+    "No",
+    "15"
+   ]
+  ]
+ },
+ {
+  "industry": "Computer repair",
+  "shop": "PC Clinic",
+  "products": [
+   [
+    "SSD installation",
+    "900",
+    "60",
+    "Bay 1",
+    "No",
+    "7"
+   ],
+   [
+    "Fan cleaning",
+    "1600",
+    "45",
+    "Bay 2",
+    "No",
+    "14"
+   ],
+   [
+    "Keyboard replacement",
+    "2500",
+    "30",
+    "Bay 3",
+    "No",
+    "0"
+   ],
+   [
+    "System setup",
+    "1300",
+    "90",
+    "Bay 4",
+    "No",
+    "15"
+   ]
+  ]
+ },
+ {
+  "industry": "Solar shop",
+  "shop": "Roshan Solar",
+  "products": [
+   [
+    "Solar panel",
+    "16500",
+    "SN-7101",
+    "12",
+    "Yes"
+   ],
+   [
+    "Inverter",
+    "68000",
+    "SN-7102",
+    "6",
+    "No"
+   ],
+   [
+    "Charge controller",
+    "8900",
+    "SN-7103",
+    "12",
+    "Yes"
+   ],
+   [
+    "DC fan",
+    "5600",
+    "SN-7104",
+    "3",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Battery shop",
+  "shop": "Power House",
+  "products": [
+   [
+    "Car battery",
+    "18900",
+    "SN-7201",
+    "12",
+    "Yes"
+   ],
+   [
+    "UPS battery",
+    "42500",
+    "SN-7202",
+    "6",
+    "No"
+   ],
+   [
+    "Bike battery",
+    "3100",
+    "SN-7203",
+    "12",
+    "Yes"
+   ],
+   [
+    "Dry cell pack",
+    "420",
+    "SN-7204",
+    "3",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Electrical store",
+  "shop": "Bijli Centre",
+  "products": [
+   [
+    "LED bulb",
+    "350",
+    "PK-7301",
+    "R-1",
+    "Piece"
+   ],
+   [
+    "Wall switch",
+    "180",
+    "PK-7302",
+    "R-2",
+    "Pair"
+   ],
+   [
+    "Extension lead",
+    "980",
+    "PK-7303",
+    "R-3",
+    "Set"
+   ],
+   [
+    "Circuit breaker",
+    "1350",
+    "PK-7304",
+    "R-4",
+    "Pack"
+   ]
+  ]
+ },
+ {
+  "industry": "AC service",
+  "shop": "Cool Air Services",
+  "products": [
+   [
+    "AC cleaning",
+    "2100",
+    "60",
+    "Bay 1",
+    "No",
+    "7"
+   ],
+   [
+    "Installation",
+    "4500",
+    "45",
+    "Bay 2",
+    "No",
+    "14"
+   ],
+   [
+    "Leak inspection",
+    "1600",
+    "30",
+    "Bay 3",
+    "No",
+    "0"
+   ],
+   [
+    "Filter replacement",
+    "1250",
+    "90",
+    "Bay 4",
+    "No",
+    "15"
+   ]
+  ]
+ },
+ {
+  "industry": "Home appliance repair",
+  "shop": "Home Fix",
+  "products": [
+   [
+    "Washer service",
+    "2200",
+    "60",
+    "Bay 1",
+    "No",
+    "7"
+   ],
+   [
+    "Fridge inspection",
+    "1400",
+    "45",
+    "Bay 2",
+    "No",
+    "14"
+   ],
+   [
+    "Microwave service",
+    "1800",
+    "30",
+    "Bay 3",
+    "No",
+    "0"
+   ],
+   [
+    "Fan repair",
+    "750",
+    "90",
+    "Bay 4",
+    "No",
+    "15"
+   ]
+  ]
+ },
+ {
+  "industry": "Plumbing",
+  "shop": "Pani Works",
+  "products": [
+   [
+    "Tap fitting",
+    "650",
+    "45",
+    "Yes",
+    "Team 1"
+   ],
+   [
+    "Pipe repair",
+    "1250",
+    "60",
+    "Yes",
+    "Team 2"
+   ],
+   [
+    "Tank cleaning",
+    "2600",
+    "30",
+    "No",
+    "Team 3"
+   ],
+   [
+    "Drain clearing",
+    "900",
+    "90",
+    "Yes",
+    "Team 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Electrician",
+  "shop": "Roshni Electric",
+  "products": [
+   [
+    "Socket fitting",
+    "450",
+    "45",
+    "Yes",
+    "Team 1"
+   ],
+   [
+    "Wiring visit",
+    "1200",
+    "60",
+    "Yes",
+    "Team 2"
+   ],
+   [
+    "Fan installation",
+    "750",
+    "30",
+    "No",
+    "Team 3"
+   ],
+   [
+    "Switchboard repair",
+    "990",
+    "90",
+    "Yes",
+    "Team 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Sanitary shop",
+  "shop": "Royal Sanitary",
+  "products": [
+   [
+    "Basin tap",
+    "2200",
+    "PK-7801",
+    "R-1",
+    "Piece"
+   ],
+   [
+    "Shower set",
+    "3900",
+    "PK-7802",
+    "R-2",
+    "Pair"
+   ],
+   [
+    "Drain cover",
+    "280",
+    "PK-7803",
+    "R-3",
+    "Set"
+   ],
+   [
+    "PVC elbow",
+    "110",
+    "PK-7804",
+    "R-4",
+    "Pack"
+   ]
+  ]
+ },
+ {
+  "industry": "Paint shop",
+  "shop": "Rang Mahal",
+  "products": [
+   [
+    "White emulsion",
+    "4100",
+    "PK-7901",
+    "R-1",
+    "Piece"
+   ],
+   [
+    "Primer",
+    "2600",
+    "PK-7902",
+    "R-2",
+    "Pair"
+   ],
+   [
+    "Roller",
+    "530",
+    "PK-7903",
+    "R-3",
+    "Set"
+   ],
+   [
+    "Wall putty",
+    "1600",
+    "PK-7904",
+    "R-4",
+    "Pack"
+   ]
+  ]
+ },
+ {
+  "industry": "Tiles and marble",
+  "shop": "Stone Gallery",
+  "products": [
+   [
+    "Floor tiles",
+    "2400",
+    "LOT-8001",
+    "5",
+    "Main",
+    "1"
+   ],
+   [
+    "Wall tiles",
+    "1750",
+    "LOT-8002",
+    "10",
+    "Annex",
+    "2"
+   ],
+   [
+    "Marble slab",
+    "5900",
+    "LOT-8003",
+    "2",
+    "Main",
+    "3"
+   ],
+   [
+    "Tile adhesive",
+    "1150",
+    "LOT-8004",
+    "4",
+    "Annex",
+    "1"
+   ]
+  ]
+ }
+]

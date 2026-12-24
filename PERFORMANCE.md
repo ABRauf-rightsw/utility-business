@@ -1,0 +1,10 @@
+# Capacity checks
+Initial targets for compiled public assets are below 50 KiB compressed JS and 25 KiB compressed CSS. Vite reported 26.01 kB gzip JS and 12.13 kB gzip CSS on the first Windows build. These exclude fonts, HTML and transport costs. No production latency measurements exist.
+Workspace and review lists paginate 20 memberships and eager load related entities. Activity pages use 15 rows. Active counts are grouped live. Inspect MySQL plans before adding summary tables. Benchmark 100, 1,000 and 10,000 tenants with skewed memberships and activity histories. Record hardware, p50/p95, errors, memory and throughput. Add million-row ledger workloads after commerce is implemented.
+
+## Customer khata volume check • 17 December 2026
+Local Laragon MySQL 8.4, PHP 8.3. Run tests/mysql.ps1 -Scale after the separate test schema has been migrated, then tests/mysql.ps1 -LedgerProfile. These commands use utility_businesses_test only. The next isolated database refresh can remove the scratch table. The retained application practice records live in utility_businesses.
+
+The scratch table copied the indexed invoice structure using CREATE TABLE LIKE, with synthetic rows spread across 120 tenant IDs. At 1,400,000 rows MySQL reported 1,118,240,768 bytes for data and indexes. There were 200,000 open invoices. The tenant-scoped Eloquent sum, count and page 20 check returned 15 rows with a consistent balance, used invoice_due_list according to EXPLAIN and took 211.50 ms. The CLI PHP peak was 24 MiB.
+
+The subsequent sequential query-builder profile measured outstanding and overdue totals, count and ordered page 20 per tenant. All 120 groups reconciled, with p50 87.07 ms, p95 164.73 ms, maximum 209.21 ms and CLI PHP peak 22 MiB. This is a local query measurement, excluding HTTP, views and user concurrency. No claim is made for all screens, production traffic, backups or highly skewed tenants. Search with a leading wildcard can scan the scoped rows. Profile frequent searches, deep pages and simultaneous traffic on the deployment host before making a capacity commitment.

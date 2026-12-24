@@ -1,0 +1,1450 @@
+[
+ {
+  "industry": "Pharmacy",
+  "shop": "Sehat Medical Store",
+  "products": [
+   [
+    "Digital thermometer",
+    "880",
+    "PH-101",
+    "2028-01-15",
+    "1",
+    "Room temperature"
+   ],
+   [
+    "Sterile gauze pack",
+    "190",
+    "PH-102",
+    "2028-02-15",
+    "10",
+    "Keep dry"
+   ],
+   [
+    "Adhesive dressing",
+    "110",
+    "PH-103",
+    "2028-03-15",
+    "5",
+    "Room temperature"
+   ],
+   [
+    "Saline sachet",
+    "65",
+    "PH-104",
+    "2028-04-15",
+    "12",
+    "Keep dry"
+   ]
+  ]
+ },
+ {
+  "industry": "Restaurant & café",
+  "shop": "Lahore Dastarkhwan",
+  "products": [
+   [
+    "Chicken karahi",
+    "1650",
+    "25",
+    "Dine-in",
+    "Yes",
+    "Counter 1"
+   ],
+   [
+    "Daal mash",
+    "390",
+    "15",
+    "Takeaway",
+    "Yes",
+    "Counter 2"
+   ],
+   [
+    "Chicken biryani",
+    "440",
+    "20",
+    "Both",
+    "Yes",
+    "Counter 3"
+   ],
+   [
+    "Roghni naan",
+    "80",
+    "10",
+    "Dine-in",
+    "Yes",
+    "Counter 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Motorcycle showroom",
+  "shop": "Ravi Bikes",
+  "products": [
+   [
+    "City 70",
+    "159900",
+    "2026",
+    "CH-301",
+    "New",
+    "White"
+   ],
+   [
+    "Roadster 125",
+    "234900",
+    "2025",
+    "CH-302",
+    "Used",
+    "Black"
+   ],
+   [
+    "Tourer 150",
+    "399000",
+    "2024",
+    "CH-303",
+    "New",
+    "Blue"
+   ],
+   [
+    "Electric scooter",
+    "189000",
+    "2026",
+    "CH-304",
+    "Used",
+    "Silver"
+   ]
+  ]
+ },
+ {
+  "industry": "Car showroom",
+  "shop": "Canal Auto Gallery",
+  "products": [
+   [
+    "Hatchback 660",
+    "2450000",
+    "2026",
+    "CH-401",
+    "New",
+    "White"
+   ],
+   [
+    "Sedan 1300",
+    "3890000",
+    "2025",
+    "CH-402",
+    "Used",
+    "Black"
+   ],
+   [
+    "Crossover 1500",
+    "5950000",
+    "2024",
+    "CH-403",
+    "New",
+    "Blue"
+   ],
+   [
+    "Mini van 1000",
+    "2350000",
+    "2026",
+    "CH-404",
+    "Used",
+    "Silver"
+   ]
+  ]
+ },
+ {
+  "industry": "Grocery",
+  "shop": "Madina Kiryana",
+  "products": [
+   [
+    "Basmati rice",
+    "360",
+    "kg",
+    "20",
+    "A-1",
+    "2027-01-20"
+   ],
+   [
+    "Chana dal",
+    "330",
+    "g",
+    "10",
+    "A-2",
+    "2027-02-20"
+   ],
+   [
+    "Wheat flour",
+    "145",
+    "pack",
+    "15",
+    "A-3",
+    "2027-03-20"
+   ],
+   [
+    "White sugar",
+    "175",
+    "kg",
+    "25",
+    "A-4",
+    "2027-04-20"
+   ]
+  ]
+ },
+ {
+  "industry": "Supermarket",
+  "shop": "Green Basket Mart",
+  "products": [
+   [
+    "Tea carton",
+    "1290",
+    "100601",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Corn flakes",
+    "570",
+    "100602",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Dish soap",
+    "210",
+    "100603",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Tissue box",
+    "230",
+    "100604",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Clothing",
+  "shop": "Rang Boutique",
+  "products": [
+   [
+    "Lawn kurta",
+    "2600",
+    "S",
+    "#293766",
+    "Summer"
+   ],
+   [
+    "Cotton shirt",
+    "1800",
+    "M",
+    "#446756",
+    "Winter"
+   ],
+   [
+    "Linen trousers",
+    "2100",
+    "L",
+    "#c3a764",
+    "All year"
+   ],
+   [
+    "Embroidered suit",
+    "6800",
+    "XL",
+    "#7f3750",
+    "Summer"
+   ]
+  ]
+ },
+ {
+  "industry": "Mobile phones",
+  "shop": "Saddar Mobiles",
+  "products": [
+   [
+    "Smart A15",
+    "34900",
+    "SIM-801",
+    "128",
+    "New",
+    "12"
+   ],
+   [
+    "Smart Pro 5G",
+    "65500",
+    "SIM-802",
+    "256",
+    "Open box",
+    "6"
+   ],
+   [
+    "Keypad Classic",
+    "4500",
+    "SIM-803",
+    "4",
+    "Used",
+    "3"
+   ],
+   [
+    "Smart Lite",
+    "26500",
+    "SIM-804",
+    "64",
+    "New",
+    "12"
+   ]
+  ]
+ },
+ {
+  "industry": "Electronics",
+  "shop": "City Electronics",
+  "products": [
+   [
+    "Ceiling fan",
+    "8500",
+    "SN-901",
+    "12",
+    "Yes"
+   ],
+   [
+    "Electric iron",
+    "3900",
+    "SN-902",
+    "6",
+    "No"
+   ],
+   [
+    "LED television",
+    "48500",
+    "SN-903",
+    "12",
+    "Yes"
+   ],
+   [
+    "Air cooler",
+    "24900",
+    "SN-904",
+    "3",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Hardware",
+  "shop": "Pak Hardware",
+  "products": [
+   [
+    "Door hinge",
+    "190",
+    "PK-1001",
+    "R-1",
+    "Piece"
+   ],
+   [
+    "Steel lock",
+    "950",
+    "PK-1002",
+    "R-2",
+    "Pair"
+   ],
+   [
+    "Screw pack",
+    "290",
+    "PK-1003",
+    "R-3",
+    "Set"
+   ],
+   [
+    "Spanner set",
+    "1990",
+    "PK-1004",
+    "R-4",
+    "Pack"
+   ]
+  ]
+ },
+ {
+  "industry": "Auto parts",
+  "shop": "Indus Auto Parts",
+  "products": [
+   [
+    "Oil filter",
+    "780",
+    "PK-1101",
+    "R-1",
+    "Piece"
+   ],
+   [
+    "Air filter",
+    "1150",
+    "PK-1102",
+    "R-2",
+    "Pair"
+   ],
+   [
+    "Brake shoe set",
+    "2400",
+    "PK-1103",
+    "R-3",
+    "Set"
+   ],
+   [
+    "Wiper pair",
+    "1450",
+    "PK-1104",
+    "R-4",
+    "Pack"
+   ]
+  ]
+ },
+ {
+  "industry": "Wholesale",
+  "shop": "Akbar Traders",
+  "products": [
+   [
+    "Tea carton",
+    "6900",
+    "LOT-1201",
+    "5",
+    "Main",
+    "1"
+   ],
+   [
+    "Soap case",
+    "4200",
+    "LOT-1202",
+    "10",
+    "Annex",
+    "2"
+   ],
+   [
+    "Biscuits carton",
+    "3400",
+    "LOT-1203",
+    "2",
+    "Main",
+    "3"
+   ],
+   [
+    "Flour sack",
+    "7200",
+    "LOT-1204",
+    "4",
+    "Annex",
+    "1"
+   ]
+  ]
+ },
+ {
+  "industry": "Distribution",
+  "shop": "Faisal Distribution",
+  "products": [
+   [
+    "Juice crate",
+    "2280",
+    "LOT-1301",
+    "5",
+    "Main",
+    "1"
+   ],
+   [
+    "Milk case",
+    "3300",
+    "LOT-1302",
+    "10",
+    "Annex",
+    "2"
+   ],
+   [
+    "Water carton",
+    "880",
+    "LOT-1303",
+    "2",
+    "Main",
+    "3"
+   ],
+   [
+    "Soda crate",
+    "1650",
+    "LOT-1304",
+    "4",
+    "Annex",
+    "1"
+   ]
+  ]
+ },
+ {
+  "industry": "Retail",
+  "shop": "Bazaar General Store",
+  "products": [
+   [
+    "Water bottle",
+    "140",
+    "1001401",
+    "Row 1",
+    "6"
+   ],
+   [
+    "School bag",
+    "1890",
+    "1001402",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Steel cup",
+    "320",
+    "1001403",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Storage jar",
+    "550",
+    "1001404",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Beauty salon",
+  "shop": "Noor Beauty Lounge",
+  "products": [
+   [
+    "Hair trim",
+    "900",
+    "45",
+    "Yes",
+    "Team 1"
+   ],
+   [
+    "Bridal makeup",
+    "22000",
+    "60",
+    "Yes",
+    "Team 2"
+   ],
+   [
+    "Facial",
+    "3200",
+    "30",
+    "No",
+    "Team 3"
+   ],
+   [
+    "Hair styling",
+    "1600",
+    "90",
+    "Yes",
+    "Team 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Barber shop",
+  "shop": "Ustad Barber",
+  "products": [
+   [
+    "Haircut",
+    "400",
+    "45",
+    "Yes",
+    "Team 1"
+   ],
+   [
+    "Beard trim",
+    "250",
+    "60",
+    "Yes",
+    "Team 2"
+   ],
+   [
+    "Shave",
+    "200",
+    "30",
+    "No",
+    "Team 3"
+   ],
+   [
+    "Hair wash",
+    "180",
+    "90",
+    "Yes",
+    "Team 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Furniture",
+  "shop": "Chiniot Furniture",
+  "products": [
+   [
+    "Dining table",
+    "58000",
+    "7",
+    "Standard",
+    "200"
+   ],
+   [
+    "Study desk",
+    "14500",
+    "12",
+    "Premium",
+    "150"
+   ],
+   [
+    "Bed frame",
+    "48000",
+    "5",
+    "Custom",
+    "250"
+   ],
+   [
+    "Wooden chair",
+    "6800",
+    "10",
+    "Standard",
+    "100"
+   ]
+  ]
+ },
+ {
+  "industry": "Stationery",
+  "shop": "Iqra Stationers",
+  "products": [
+   [
+    "Blue pen",
+    "40",
+    "1001801",
+    "Row 1",
+    "6"
+   ],
+   [
+    "Exercise book",
+    "150",
+    "1001802",
+    "Row 2",
+    "10"
+   ],
+   [
+    "Geometry box",
+    "390",
+    "1001803",
+    "Row 3",
+    "8"
+   ],
+   [
+    "Sketch pad",
+    "320",
+    "1001804",
+    "Row 4",
+    "4"
+   ]
+  ]
+ },
+ {
+  "industry": "Bookstore",
+  "shop": "Kitab Ghar",
+  "products": [
+   [
+    "Urdu primer",
+    "380",
+    "2026",
+    "Urdu",
+    "Paperback",
+    "Bay 1"
+   ],
+   [
+    "Math workbook",
+    "550",
+    "2024",
+    "English",
+    "Hardcover",
+    "Bay 2"
+   ],
+   [
+    "Poetry collection",
+    "990",
+    "2025",
+    "Bilingual",
+    "Paperback",
+    "Bay 3"
+   ],
+   [
+    "English dictionary",
+    "1450",
+    "2023",
+    "Urdu",
+    "Hardcover",
+    "Bay 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Bakery",
+  "shop": "Savera Bakers",
+  "products": [
+   [
+    "Milk bread",
+    "190",
+    "F-2001",
+    "2026-12-16",
+    "2026-12-18",
+    "Yes"
+   ],
+   [
+    "Fruit cake",
+    "540",
+    "F-2002",
+    "2026-12-16",
+    "2026-12-20",
+    "No"
+   ],
+   [
+    "Chicken patty",
+    "150",
+    "F-2003",
+    "2026-12-16",
+    "2026-12-19",
+    "Yes"
+   ],
+   [
+    "Butter biscuits",
+    "450",
+    "F-2004",
+    "2026-12-16",
+    "2026-12-22",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Repair workshop",
+  "shop": "Ustad Workshop",
+  "products": [
+   [
+    "Tune up",
+    "1800",
+    "60",
+    "Bay 1",
+    "No",
+    "7"
+   ],
+   [
+    "Oil change labour",
+    "550",
+    "45",
+    "Bay 2",
+    "No",
+    "14"
+   ],
+   [
+    "Fault check",
+    "1000",
+    "30",
+    "Bay 3",
+    "No",
+    "0"
+   ],
+   [
+    "Wheel alignment",
+    "1600",
+    "90",
+    "Bay 4",
+    "No",
+    "15"
+   ]
+  ]
+ },
+ {
+  "industry": "Agriculture",
+  "shop": "Kisan Supply",
+  "products": [
+   [
+    "Wheat seed",
+    "3500",
+    "AG-2201",
+    "8",
+    "Shed 1"
+   ],
+   [
+    "Drip hose roll",
+    "2800",
+    "AG-2202",
+    "12",
+    "Shed 2"
+   ],
+   [
+    "Garden hoe",
+    "920",
+    "AG-2203",
+    "10",
+    "Shed 3"
+   ],
+   [
+    "Compost bag",
+    "650",
+    "AG-2204",
+    "4",
+    "Shed 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Produce wholesale",
+  "shop": "Sabzi Mandi Traders",
+  "products": [
+   [
+    "Potato",
+    "70",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-2301"
+   ],
+   [
+    "Onion",
+    "110",
+    "crate",
+    "B",
+    "2026-12-16",
+    "M-2302"
+   ],
+   [
+    "Tomato",
+    "125",
+    "dozen",
+    "Mixed",
+    "2026-12-16",
+    "M-2303"
+   ],
+   [
+    "Green chilli",
+    "190",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-2304"
+   ]
+  ]
+ },
+ {
+  "industry": "Services",
+  "shop": "Khidmat Services",
+  "products": [
+   [
+    "Home visit",
+    "650",
+    "45",
+    "Yes",
+    "Team 1"
+   ],
+   [
+    "Inspection",
+    "1000",
+    "60",
+    "Yes",
+    "Team 2"
+   ],
+   [
+    "Installation",
+    "1800",
+    "30",
+    "No",
+    "Team 3"
+   ],
+   [
+    "Monthly maintenance",
+    "3000",
+    "90",
+    "Yes",
+    "Team 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Manufacturing",
+  "shop": "Gujranwala Works",
+  "products": [
+   [
+    "Steel tray",
+    "610",
+    "7",
+    "Standard",
+    "200"
+   ],
+   [
+    "Water jug",
+    "1280",
+    "12",
+    "Premium",
+    "150"
+   ],
+   [
+    "Serving bowl",
+    "790",
+    "5",
+    "Custom",
+    "250"
+   ],
+   [
+    "Dinner plate",
+    "440",
+    "10",
+    "Standard",
+    "100"
+   ]
+  ]
+ },
+ {
+  "industry": "Rental",
+  "shop": "Aman Rentals",
+  "products": [
+   [
+    "Folding chair",
+    "60",
+    "2000",
+    "Day",
+    "Yes",
+    "R-2601"
+   ],
+   [
+    "Round table",
+    "450",
+    "3500",
+    "Night",
+    "No",
+    "R-2602"
+   ],
+   [
+    "Carpet roll",
+    "850",
+    "1800",
+    "Week",
+    "Yes",
+    "R-2603"
+   ],
+   [
+    "Pedestal fan",
+    "650",
+    "1000",
+    "Day",
+    "Yes",
+    "R-2604"
+   ]
+  ]
+ },
+ {
+  "industry": "Jewelry",
+  "shop": "Zewar Centre",
+  "products": [
+   [
+    "Silver ring",
+    "4200",
+    "3.5",
+    "Silver",
+    "600"
+   ],
+   [
+    "Pendant",
+    "6800",
+    "6.25",
+    "Gold",
+    "900"
+   ],
+   [
+    "Bangle pair",
+    "15500",
+    "12.75",
+    "Alloy",
+    "1500"
+   ],
+   [
+    "Stud earrings",
+    "3700",
+    "2.9",
+    "Silver",
+    "450"
+   ]
+  ]
+ },
+ {
+  "industry": "Footwear",
+  "shop": "Peshawar Chappal House",
+  "products": [
+   [
+    "Leather chappal",
+    "3500",
+    "S",
+    "#293766",
+    "Summer"
+   ],
+   [
+    "School shoe",
+    "2600",
+    "M",
+    "#446756",
+    "Winter"
+   ],
+   [
+    "Running shoe",
+    "4200",
+    "L",
+    "#c3a764",
+    "All year"
+   ],
+   [
+    "Khussa",
+    "1950",
+    "XL",
+    "#7f3750",
+    "Summer"
+   ]
+  ]
+ },
+ {
+  "industry": "Online seller",
+  "shop": "Click Bazaar",
+  "products": [
+   [
+    "Phone stand",
+    "590",
+    "Website",
+    "2",
+    "Yes",
+    "WEB-2901"
+   ],
+   [
+    "Travel pouch",
+    "730",
+    "Marketplace",
+    "3",
+    "Yes",
+    "WEB-2902"
+   ],
+   [
+    "Cable set",
+    "490",
+    "Social",
+    "1",
+    "Yes",
+    "WEB-2903"
+   ],
+   [
+    "Desk light",
+    "1350",
+    "Website",
+    "4",
+    "Yes",
+    "WEB-2904"
+   ]
+  ]
+ },
+ {
+  "industry": "Custom",
+  "shop": "Apna Business",
+  "products": [
+   [
+    "Consultation",
+    "1200",
+    "REF-3001",
+    "Local test entry number 1"
+   ],
+   [
+    "Sample kit",
+    "850",
+    "REF-3002",
+    "Local test entry number 2"
+   ],
+   [
+    "Standard package",
+    "2600",
+    "REF-3003",
+    "Local test entry number 3"
+   ],
+   [
+    "Extended package",
+    "4800",
+    "REF-3004",
+    "Local test entry number 4"
+   ]
+  ]
+ },
+ {
+  "industry": "Tailoring",
+  "shop": "Master Stitch",
+  "products": [
+   [
+    "Shalwar kameez",
+    "1800",
+    "5",
+    "Yes",
+    "T-3101"
+   ],
+   [
+    "Waistcoat",
+    "2500",
+    "7",
+    "Yes",
+    "T-3102"
+   ],
+   [
+    "Trouser alteration",
+    "350",
+    "1",
+    "No",
+    "T-3103"
+   ],
+   [
+    "Kurta stitching",
+    "1200",
+    "4",
+    "Yes",
+    "T-3104"
+   ]
+  ]
+ },
+ {
+  "industry": "Dairy shop",
+  "shop": "Punjab Milk Point",
+  "products": [
+   [
+    "Fresh milk",
+    "230",
+    "F-3201",
+    "2026-12-16",
+    "2026-12-18",
+    "Yes"
+   ],
+   [
+    "Yogurt",
+    "280",
+    "F-3202",
+    "2026-12-16",
+    "2026-12-20",
+    "No"
+   ],
+   [
+    "Desi ghee",
+    "2600",
+    "F-3203",
+    "2026-12-16",
+    "2026-12-19",
+    "Yes"
+   ],
+   [
+    "Butter",
+    "850",
+    "F-3204",
+    "2026-12-16",
+    "2026-12-22",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Meat shop",
+  "shop": "Halal Meat House",
+  "products": [
+   [
+    "Beef mince",
+    "1290",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-3301"
+   ],
+   [
+    "Mutton",
+    "2450",
+    "crate",
+    "B",
+    "2026-12-16",
+    "M-3302"
+   ],
+   [
+    "Beef cubes",
+    "1250",
+    "dozen",
+    "Mixed",
+    "2026-12-16",
+    "M-3303"
+   ],
+   [
+    "Boneless beef",
+    "1540",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-3304"
+   ]
+  ]
+ },
+ {
+  "industry": "Poultry shop",
+  "shop": "Bismillah Poultry",
+  "products": [
+   [
+    "Whole chicken",
+    "610",
+    "F-3401",
+    "2026-12-16",
+    "2026-12-18",
+    "Yes"
+   ],
+   [
+    "Breast fillet",
+    "940",
+    "F-3402",
+    "2026-12-16",
+    "2026-12-20",
+    "No"
+   ],
+   [
+    "Chicken wings",
+    "580",
+    "F-3403",
+    "2026-12-16",
+    "2026-12-19",
+    "Yes"
+   ],
+   [
+    "Egg dozen",
+    "330",
+    "F-3404",
+    "2026-12-16",
+    "2026-12-22",
+    "No"
+   ]
+  ]
+ },
+ {
+  "industry": "Fish market",
+  "shop": "Karachi Fish Corner",
+  "products": [
+   [
+    "Rohu",
+    "820",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-3501"
+   ],
+   [
+    "Pomfret",
+    "2200",
+    "crate",
+    "B",
+    "2026-12-16",
+    "M-3502"
+   ],
+   [
+    "Prawns",
+    "1900",
+    "dozen",
+    "Mixed",
+    "2026-12-16",
+    "M-3503"
+   ],
+   [
+    "Sole fish",
+    "940",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-3504"
+   ]
+  ]
+ },
+ {
+  "industry": "Fruit shop",
+  "shop": "Multan Fruit Basket",
+  "products": [
+   [
+    "Mango",
+    "280",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-3601"
+   ],
+   [
+    "Apple",
+    "340",
+    "crate",
+    "B",
+    "2026-12-16",
+    "M-3602"
+   ],
+   [
+    "Banana",
+    "190",
+    "dozen",
+    "Mixed",
+    "2026-12-16",
+    "M-3603"
+   ],
+   [
+    "Guava",
+    "150",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-3604"
+   ]
+  ]
+ },
+ {
+  "industry": "Vegetable shop",
+  "shop": "Fresh Sabzi",
+  "products": [
+   [
+    "Carrot",
+    "130",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-3701"
+   ],
+   [
+    "Cabbage",
+    "120",
+    "crate",
+    "B",
+    "2026-12-16",
+    "M-3702"
+   ],
+   [
+    "Peas",
+    "230",
+    "dozen",
+    "Mixed",
+    "2026-12-16",
+    "M-3703"
+   ],
+   [
+    "Okra",
+    "190",
+    "kg",
+    "A",
+    "2026-12-16",
+    "M-3704"
+   ]
+  ]
+ },
+ {
+  "industry": "Dry fruits",
+  "shop": "Quetta Dry Fruits",
+  "products": [
+   [
+    "Almonds",
+    "2900",
+    "kg",
+    "20",
+    "A-1",
+    "2027-01-20"
+   ],
+   [
+    "Cashews",
+    "3800",
+    "g",
+    "10",
+    "A-2",
+    "2027-02-20"
+   ],
+   [
+    "Walnuts",
+    "1900",
+    "pack",
+    "15",
+    "A-3",
+    "2027-03-20"
+   ],
+   [
+    "Raisins",
+    "1100",
+    "kg",
+    "25",
+    "A-4",
+    "2027-04-20"
+   ]
+  ]
+ },
+ {
+  "industry": "Spice shop",
+  "shop": "Masala Ghar",
+  "products": [
+   [
+    "Red chilli",
+    "1250",
+    "kg",
+    "20",
+    "A-1",
+    "2027-01-20"
+   ],
+   [
+    "Cumin",
+    "1600",
+    "g",
+    "10",
+    "A-2",
+    "2027-02-20"
+   ],
+   [
+    "Turmeric",
+    "890",
+    "pack",
+    "15",
+    "A-3",
+    "2027-03-20"
+   ],
+   [
+    "Coriander",
+    "760",
+    "kg",
+    "25",
+    "A-4",
+    "2027-04-20"
+   ]
+  ]
+ },
+ {
+  "industry": "Flour mill",
+  "shop": "Chakki House",
+  "products": [
+   [
+    "Wheat flour sack",
+    "1450",
+    "LOT-4001",
+    "5",
+    "Main",
+    "1"
+   ],
+   [
+    "Maize flour sack",
+    "2100",
+    "LOT-4002",
+    "10",
+    "Annex",
+    "2"
+   ],
+   [
+    "Bran bag",
+    "990",
+    "LOT-4003",
+    "2",
+    "Main",
+    "3"
+   ],
+   [
+    "Gram flour sack",
+    "3300",
+    "LOT-4004",
+    "4",
+    "Annex",
+    "1"
+   ]
+  ]
+ }
+]

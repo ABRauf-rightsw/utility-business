@@ -1,0 +1,8 @@
+# Planned metadata runtime
+Owner draft → validate field keys, types, limits, dependencies and role masks → publish immutable version → resolve tenant and permission → validate allowed input → compute derived values → transactionally save versioned JSON, typed projections, links and audit event → queue idempotent workflow.
+Use stable field IDs and retain old versions on retirement. Compile queries from trusted column maps and bound values. Parse arithmetic into a bounded tree with decimal operands, explicit operators and cycle checks. Never evaluate source code. Index only selected fields to bound write amplification.
+
+## Current implementation
+On first approval, CatalogSchema copies the industry preset into that tenant. The 120 classifications map to 27 starting layouts. Sharing a preset does not link future field edits between tenants.
+Catalog owners can change labels, order, required status, column visibility and dropdown choices. Existing types are immutable. Archive a field and add a different label when changing its type. Archived definitions remain available for restoration. Required rules apply on the next save. Removing a selected option may require choosing a replacement on the next edit. The product name remains required. Codes can be managed manually or generated internally. Up to 50 fields can be active.
+Each configuration change records a versioned snapshot. The item retains the version used at last save. This is not an edit history of product values. Typed projections, computed fields, drag-and-drop layouts, per-employee views and a general module runtime remain planned.

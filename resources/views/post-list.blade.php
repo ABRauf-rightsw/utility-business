@@ -1,0 +1,3 @@
+<div class="posts" data-stagger>@forelse($posts as $post)<a class="post-card" href="/blog/{{$post->slug}}" data-reveal>
+<div class="cover-wrap">@if($post->cover)<img src="/blog/{{$post->slug}}/cover" loading="lazy" alt="">@else<div class="drawing"><i data-lucide="newspaper"></i></div>@endif</div>
+<span class="meta">{{$post->category}} · {{$post->published_at->timezone('Asia/Karachi')->format('d M Y')}}</span><h3>{{$post->title}}</h3><p class="truncate-2">{{Str::limit($post->body,140)}}</p><span class="link">Read article <i data-lucide="arrow-up-right"></i></span></a>@empty<x-empty icon="newspaper" title="No published articles yet."/>@endforelse</div>

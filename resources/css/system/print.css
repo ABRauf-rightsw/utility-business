@@ -1,0 +1,16 @@
+@layer components {
+  @media print {
+    @page { size: A4; margin: 14mm; }
+    html, body, body.desk { background: #fff !important; color: #000; }
+    body.desk { --ink: #000; --ink-2: #333; --ink-3: #555; --surface: #fff; --surface-2: #fff; --sunken: #f3f3f1; --line: #ccc; --line-2: #bbb; --brand: #0b5c48; color-scheme: light; }
+    .side, .side-scrim, .topbar, .toast-stack, .no-print, .skip, .page-flash { display: none !important; }
+    .desk-shell { display: block; }
+    .page, .paper-wrap { max-width: none; width: 100%; padding: 0; margin: 0; display: block; }
+    .bill, .panel.bill { border: 0; box-shadow: none; padding: 0; border-radius: 0; }
+    .bill::before { display: none; }
+    .bill tr, .bill-total, .bill-head, .bill-balance { break-inside: avoid; }
+    .bill thead { display: table-header-group; }
+    .scroll { overflow: visible; background: none; }
+    a { color: inherit; text-decoration: none; }
+  }
+}

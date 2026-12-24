@@ -1,0 +1,2 @@
+(function(){var d=document.documentElement;try{var p=localStorage.getItem('palette');d.classList.toggle('dark',p?p==='dark':matchMedia('(prefers-color-scheme: dark)').matches);if(localStorage.getItem('sidebar')==='collapsed')d.setAttribute('data-sidebar','collapsed')}catch(e){}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('js-motion');setTimeout(function(){if(!d.classList.contains('motion-ready'))d.classList.remove('js-motion')},4000)}})();

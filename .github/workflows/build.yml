@@ -1,0 +1,46 @@
+name: Verify and package
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: gd, exif, mbstring, pdo_mysql, pdo_sqlite, intl, zip, bcmath
+          coverage: none
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: |
+          composer validate --strict
+          composer install --no-interaction --prefer-dist
+          composer check-platform-reqs
+          composer audit
+          npm ci
+          npm audit --audit-level=high
+          npm run build
+          cp .env.example .env
+          php artisan key:generate
+          php artisan test
+          php artisan config:cache
+          php artisan route:cache
+          php artisan view:cache
+      - name: Stage clean release
+        run: |
+          mkdir release
+          git archive HEAD app bootstrap config database/migrations database/seeders database/data public resources/views routes artisan composer.json composer.lock | tar -x -C release
+          cp -R public/build release/public/
+          cd release
+          mkdir -p bootstrap/cache storage/framework/{cache/data,sessions,views} storage/logs storage/app/{private,public}
+          composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader --no-scripts
+          composer check-platform-reqs --no-dev
+          zip -qr ../utility-businesses.zip . -x '*.env' '*.env.*' '*.sqlite*' '*.log' '*/.git/*' '*/node_modules/*'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: utility-businesses
+          path: utility-businesses.zip

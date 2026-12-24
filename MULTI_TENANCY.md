@@ -1,0 +1,3 @@
+# Access contract
+Authenticated identity → verified email → fresh membership lookup → tenant status and subscription check → capability policy → scoped query. Treat URL and session IDs as selectors only. Platform capabilities never imply membership. Reject missing context. Scope both sides of relationships and unique validation. Set tenant on insert server-side and prohibit reassignment. Never use unscoped bulk updates for user inputs.
+Jobs must carry scalar tenant and actor keys, reauthorize at execution and clear context in finally. Prefix private storage, caches and locks with tenant ID. Authorize every download and export. Keep platform billing review separate from business data.

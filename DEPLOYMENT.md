@@ -12,6 +12,6 @@ The build workflow is pending its first GitHub run. Do not accept live customer 
 
 
 ## Public domain and indexing
-- The intended public URL is https://utilitiestools.online. Check domain spelling, registration and DNS delegation before setup. Configure APP_URL=https://utilitiestools.online only on the verified public deployment. Redirect HTTP and alternate hostnames to the same origin once HTTPS is working. The canonical origin in App\Services\PublicSeo and public/robots.txt must agree with it.
+- The intended public URL is https://utilityspacetool.online. Check domain spelling, registration and DNS delegation before setup. Configure APP_URL=https://utilityspacetool.online only on the verified public deployment. Redirect HTTP and alternate hostnames to the same origin once HTTPS is working. The canonical origin in App\Services\PublicSeo and public/robots.txt must agree with it.
 - Keep staging private. Do not expose the local market database or its shared credentials. Set LOCAL_MARKET_FIXTURES=false for a separate clean production environment. Include database/data in the release for the CMS starter copy. Keep the local environment bound to loopback.
 - Check all public routes and confirm that /robots.txt and /sitemap.xml serve the intended production origin. Use SEO_RESEARCH.md for the Search Console, content and advertising checklist. No ad script, paid checkout or automated renewal is enabled.

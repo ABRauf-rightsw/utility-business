@@ -1,6 +1,6 @@
 # Utility Businesses | Pakistan search and pricing plan
 
-17 December 2026 · English content for Pakistan · https://utilitiestools.online/
+24 December 2026 · English content for Pakistan · https://utilityspacetool.online/
 
 ## Search priorities
 
@@ -8,6 +8,8 @@ The priority order reflects product fit, purchase intent and the types of pages 
 
 | Priority | Search phrases to test | Primary page | What the visitor gets |
 |---|---|---|---|
+| 1 | Utility Businesses, Utility Businesses Pakistan, Utility Businesses inventory | / | Brand, inventory, sales and Khata overview |
+| 1 | digital khata Pakistan, udhaar and jama, customer and supplier ledger | /business/digital-khata-software | Invoice and collection example with an outstanding balance |
 | 1 | online inventory management software Pakistan, inventory software for small businesses, stock management software for shops | / | Product overview, stock example, pricing and trial |
 | 1 | inventory management software price in Pakistan, monthly shop software price, billing software cost PKR | /pricing | Full term prices, savings, trial rules and prefilled enquiry |
 | 1 | kiryana store software Pakistan, karyana shop billing, grocery stock management | /business/kiryana-store-software | Loose goods and sealed packs on the same bill |
@@ -40,7 +42,7 @@ The 14-day trial still starts at approval. The enquiry form does not take paymen
 
 ## Launch and measurement
 
-1. The local resolver failed and [Google Public DNS](https://dns.google/resolve?name=utilitiestools.online&type=A) returned status 3 (NXDOMAIN) for A, AAAA and NS on the check date. Verify the exact registered spelling and delegation with the registrar. Once DNS is active, configure the host-provided target and HTTPS. The old robots file used a different hostname. All generated canonicals now use the supplied spelling.
+1. The live homepage, robots file and sitemap returned HTTP 200 on the supplied domain. Before this patch, all three pointed search engines to a different domain. Check again after publishing.
 2. Follow DEPLOYMENT.md using a separate production database. Keep the public host inaccessible to demo logins. Configure the production origin and consolidate www, HTTP and duplicate paths using permanent redirects. See [Google canonical guidance](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls).
 3. Confirm HTTPS responses for /, /pricing, /robots.txt and /sitemap.xml without authentication. Validate the structured data on the deployed pages. No fabricated ratings or reviews are included. Schema does not guarantee a rich result.
 4. [Verify a Search Console domain property](https://support.google.com/webmasters/answer/9008080) and [submit the sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap). Inspect the homepage, pricing page and three primary trade guides. Track exclusions and the selected canonical for each URL. [Google’s SEO guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) makes clear that no specific position can be promised.
@@ -107,7 +109,7 @@ One primary intent per URL. Help articles answer "how" questions and link to the
 | Help Center and FAQ | 26 articles in 7 categories, FAQ page with FAQPage markup |
 | Clear navigation and footer links to policies | Done |
 | Original, substantial content | Partly. Blog has three articles. Add the articles listed under "Future AdSense preparation" |
-| Working domain over HTTPS | **Not verified.** DNS returned NXDOMAIN on the previous check |
+| Working domain over HTTPS | HTTPS returned 200. Verify canonical URLs again after deploying. |
 | Operator identity and contact details on Contact/About | Review before applying |
 | No ads, ads.txt, publisher ID or ad scripts | Confirmed. `x-ad-slot` renders nothing unless `ADS_ENABLED=true` and a valid `ADSENSE_CLIENT` are set |
 | Consent notice, cookie policy and CSP update before ads | Required before enabling. Not done |

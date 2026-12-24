@@ -1,4 +1,4 @@
-<x-layout :title="\App\Services\SeoMeta::HOME[0]" :description="\App\Services\SeoMeta::HOME[1]">
+<x-layout :title="\App\Services\SeoMeta::HOME[0]" :description="\App\Services\SeoMeta::HOME[1]" :offers="$plans->map->offer()->all()">
 {{-- Hero --}}
 <section class="hero" data-dark data-scroll>
 <div class="hero-sky" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -7,7 +7,7 @@
 <div class="hero-grain" aria-hidden="true"></div>
 <div class="wrap hero-grid">
 <div class="hero-copy">
-<a class="hero-tag" href="/how-it-works"><b>PKR</b>Built for businesses in Pakistan <i data-lucide="arrow-right"></i></a>
+<a class="hero-tag" href="/how-it-works"><b>PKR</b>Utility Businesses Pakistan <i data-lucide="arrow-right"></i></a>
 <h1 class="inventory-heading"><span class="line"><span>Online inventory software</span></span><span class="line"><span><em class="ink">for Pakistani shops.</em></span></span></h1>
 <p class="lead">{{$intro}}</p>
 <div class="actions"><a class="btn large" href="/register">Start free trial <i data-lucide="arrow-right" class="arrow"></i></a><a href="/business/inventory-management-software" class="btn large soft"><i data-lucide="circle-play"></i> See stock tracking</a></div>
@@ -116,7 +116,8 @@
 {{-- Guides --}}
 <section class="section tight">
 <div class="wrap">
-<div class="section-head row" data-reveal><div><span class="eyebrow">Industry guides</span><h2>Start with your trade.</h2></div><a class="link" href="/industries">Browse all industries <i data-lucide="arrow-up-right"></i></a></div>
+<div class="section-head row" data-reveal><div><span class="eyebrow">Industry guides</span><h2>Inventory and billing for your shop</h2></div><a class="link" href="/industries">Browse all industries <i data-lucide="arrow-up-right"></i></a></div>
+<p class="lead">See how a <a class="link" href="/business/kiryana-store-software">kiryana store bills loose groceries</a>, a <a class="link" href="/business/pharmacy-management-software">medical store tracks batches</a> or a wholesaler records udhaar and jama in a <a class="link" href="/business/digital-khata-software">digital khata</a>.</p>
 @include('guides')
 </div></section>
 

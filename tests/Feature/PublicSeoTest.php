@@ -9,7 +9,22 @@ use Tests\TestCase;
 
 class PublicSeoTest extends TestCase
 {
-    private const SITE = 'https://utilitiestools.online';
+    private const SITE = 'https://utilityspacetool.online';
+
+    public function test_search_identity_and_linked_khata_guide(): void
+    {
+        $this->seed();
+        $html = $this->get('/?utm_source=search')->assertOk()
+            ->assertSee('<title>Utility Businesses · Inventory &amp; Billing Software in Pakistan</title>', false)
+            ->assertSee('property="og:url" content="'.self::SITE.'/"', false)
+            ->assertSee('href="/business/digital-khata-software"', false)
+            ->getContent();
+        $graph = json_decode(Str::betweenFirst($html, '<script type="application/ld+json">', '</script>'), true, flags: JSON_THROW_ON_ERROR)['@graph'];
+        $this->assertSame('Utility Businesses', $graph[1]['name']);
+        $this->assertSame('utilityspacetool.online', $graph[1]['alternateName']);
+        $this->assertSame(self::SITE.'/pricing#plan-1', $graph[2]['mainEntity']['offers'][0]['url']);
+        $this->get('/business/digital-khata-software')->assertOk()->assertSee('Record udhaar')->assertSee('PKR 1,500')->assertDontSee('does not yet maintain');
+    }
 
     public function test_public_pages_canonical_sitemap_and_private_pages()
     {

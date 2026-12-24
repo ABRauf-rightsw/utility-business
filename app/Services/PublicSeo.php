@@ -4,7 +4,7 @@ namespace App\Services;
 
 class PublicSeo
 {
-    public const ORIGIN = 'https://utilitiestools.online';
+    public const ORIGIN = 'https://utilityspacetool.online';
 
     public static function url(string $path): string
     {
@@ -47,7 +47,7 @@ class PublicSeo
         $url = self::canonical();
         $site = self::url('/');
         $org = ['@type' => 'Organization', '@id' => $site.'#publisher', 'name' => SupportSettings::get('seo_site_name'), 'url' => $site, 'logo' => self::url('/mark.svg'), 'contactPoint' => ['@type' => 'ContactPoint', 'contactType' => 'customer support', 'telephone' => '+'.preg_replace('/\D/', '', SupportSettings::get('whatsapp_number')), 'areaServed' => 'PK', 'url' => self::url('/contact')]];
-        $website = ['@type' => 'WebSite', '@id' => $site.'#website', 'name' => $org['name'], 'url' => $site, 'publisher' => ['@id' => $org['@id']]];
+        $website = ['@type' => 'WebSite', '@id' => $site.'#website', 'name' => $org['name'], 'alternateName' => parse_url($site, PHP_URL_HOST), 'url' => $site, 'publisher' => ['@id' => $org['@id']]];
         $page = ['@type' => $article ? 'Article' : 'WebPage', 'name' => $title, 'description' => $description, 'url' => $url, 'inLanguage' => 'en-PK', 'isPartOf' => ['@id' => $website['@id']], 'publisher' => ['@id' => $org['@id']]] + ($article ?? []);
         if ($offers) {
             $page['mainEntity'] = ['@type' => 'WebApplication', 'name' => $org['name'], 'url' => $site, 'applicationCategory' => 'BusinessApplication', 'operatingSystem' => 'Web browser', 'offers' => $offers];

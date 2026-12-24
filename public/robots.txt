@@ -7,4 +7,4 @@ Disallow: /verify-email
 Disallow: /support/
 Disallow: /help?q=
 
-Sitemap: https://utilitiestools.online/sitemap.xml
+Sitemap: https://utilityspacetool.online/sitemap.xml

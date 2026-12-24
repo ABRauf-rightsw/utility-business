@@ -45,8 +45,10 @@ $steps=match($page->slug){
 'Review the day at the counter'=>'Open Invoices and select Today. Compare issued bills with handover notes. The invoice list records sales and does not reconcile cash drawers or process card payments.',
 ],
 'digital-khata-software'=>[
-'Keep references consistent'=>'Use the same customer reference in your separate credit ledger and note each invoice number beside the sale. This makes two orders for the same amount easy to distinguish.',
-'Avoid double counting'=>'For a PKR 2,000 invoice and a PKR 500 payment, the outstanding balance in your ledger is PKR 1,500. Do not create a second sales invoice for the payment. Utility Businesses records invoices but does not yet maintain a running credit ledger.',
+'Record udhaar from an unpaid invoice'=>'Suppose a customer takes groceries worth PKR 2,000 on credit. Issue the invoice, set a due date and link the outstanding PKR 2,000 to the customer’s Khata account. The invoice number identifies the sale when the customer returns.',
+'Enter jama when a customer pays'=>'Record a PKR 500 collection on the linked invoice. The invoice and the customer ledger now show PKR 1,500 still due on this sale. Enter the payment once to avoid counting it twice.',
+'Track a supplier delivery separately'=>'When a wholesaler delivers ten cartons, receive the stock first. Link the receipt to the supplier’s account and confirm the purchase amount. If the order costs PKR 12,000 and you pay PKR 8,000, the remaining payable for this order is PKR 4,000.',
+'Check outstanding balances before closing'=>'Review overdue customer charges and upcoming supplier payments separately. Compare the running balance with the account statement before sharing it with the other party.',
 ],
 default=>[]};
 @endphp
@@ -61,5 +63,7 @@ default=>[]};
 <output aria-live="polite">990 kg remaining</output></section>
 @endif
 <div class="related"><a href="/pricing"><i data-lucide="tags"></i>Compare pricing</a><a href="/industries"><i data-lucide="store"></i>More industry guides</a>
+@if($page->slug==='digital-khata-software')<a href="/business/shop-invoicing-software">Create a shop invoice</a>
+@elseif(in_array($page->slug,['shop-invoicing-software','wholesale-management-software','kiryana-store-software']))<a href="/business/digital-khata-software">Manage udhaar and jama in Digital Khata</a>@endif
 @if($page->slug!=='inventory-management-software')<a href="/business/inventory-management-software"><i data-lucide="calculator"></i>Try the stock calculator</a>@endif</div>
 </div>

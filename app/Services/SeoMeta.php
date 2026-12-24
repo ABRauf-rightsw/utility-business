@@ -17,7 +17,7 @@ class SeoMeta
 {
     private const CACHE = 'seo_overrides_v1';
 
-    public const HOME = ['Online Inventory Management Software in Pakistan', 'Track shop stock, create invoices in PKR and review sales online. Set up products and staff access for a kiryana store, pharmacy or wholesale business.'];
+    public const HOME = ['Inventory & Billing Software in Pakistan', 'Utility Businesses helps Pakistani shops track stock, print PKR invoices and manage digital khata for customers and suppliers. Try 14 days after approval.'];
 
     public const INDUSTRIES = ['Inventory software by industry in Pakistan', 'Find your trade and compare catalog fields for grocery stores, medical stores, clothing shops and wholesalers in Pakistan.'];
 
@@ -71,6 +71,23 @@ class SeoMeta
         return Str::limit(Str::squish($body), 145);
     }
 
+    public static function pageMeta(object $page): array
+    {
+        return match ($page->slug) {
+            'digital-khata-software' => ['Digital Khata Software in Pakistan', 'Record customer udhaar, jama and supplier payments online. Link unpaid invoices to your digital khata and check overdue balances in PKR.'],
+            'pharmacy-management-software' => ['Pharmacy Inventory Software in Pakistan', 'Set up a medical store catalog with medicine batches, expiry dates and strip counts. See how a sale changes the stock for one batch.'],
+            'kiryana-store-software' => ['Kiryana Store Billing Software in Pakistan', 'Bill loose groceries by weight and sealed packs by quantity. Follow a mixed kiryana sale and check the stock left on your shelves.'],
+            'shop-invoicing-software' => ['Online Billing Software for Pakistani Shops', 'Create a printable PKR invoice with your shop logo and item prices. See how to bill a custom item and deduct tracked stock.'],
+            'inventory-management-software' => ['Online Stock Management for Small Businesses', 'Calculate remaining stock after a sale in kilograms. Learn how to set opening balances, track inventory movements and reconcile a shelf count.'],
+            'restaurant-management-software' => ['Restaurant Billing and Menu Stock in Pakistan', 'Track prepared portions, bill different serving sizes and separate delivery charges from food sales with an online restaurant catalog.'],
+            'motorcycle-showroom-software' => ['Motorcycle Showroom Inventory Software', 'Track motorcycle stock by engine and chassis number. Match a bike to its invoice and check the remaining balance before handover.'],
+            'retail-pos-software' => ['Retail Billing and Stock Control in Pakistan', 'Give sizes and colors separate stock counts, help cashiers find the right product and review retail invoices at the end of the day.'],
+            'wholesale-management-software' => ['Wholesale Inventory Software in Pakistan', 'Track wholesale stock by carton, piece or weight. Convert case prices to unit prices and compare weekly sales with dispatch records.'],
+            'employee-management-software' => ['Cashier and Employee Permissions for Shops', 'Create staff accounts, let cashiers issue invoices and restrict who can change prices or delete products. Check activity before a shift handover.'],
+            default => [$page->title, self::pageDescription($page->body)],
+        };
+    }
+
     /**
      * Every indexable public URL with the metadata its view renders before overrides.
      *
@@ -86,7 +103,7 @@ class SeoMeta
                 'blog' => self::BLOG,
                 'help' => self::HELP,
                 'pricing' => [$page->title, self::pricingDescription(SubscriptionPlan::published())],
-                default => [$page->title, self::pageDescription($page->body)],
+                default => self::pageMeta($page),
             };
             if ($forSitemap && $page->slug === 'blog' && ! SupportSettings::enabled('sitemap_blog')) {
                 continue;
@@ -109,7 +126,12 @@ class SeoMeta
             }
         }
         if ($forSitemap) {
-            $items = array_values(array_filter($items, fn ($item) => ! self::noindex($item['path'])));
+            $items = array_values(array_filter($items, function ($item) {
+                $path = $item['path'];
+                $canonical = self::override($path)['canonical'] ?? null;
+
+                return ! self::noindex($path) && (! $canonical || $canonical === $path);
+            }));
         }
 
         return $items;

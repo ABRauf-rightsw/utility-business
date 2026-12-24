@@ -1,8 +1,9 @@
 @php
+[$searchTitle,$searchDescription]=\App\Services\SeoMeta::pageMeta($page);
 $faqs=$page->slug==='faq'?\App\Models\HelpArticle::published()->where('is_faq',true)->with('category')->orderBy('help_category_id')->orderBy('position')->get():collect();
 $faqSchema=$faqs->isEmpty()?[]:[['@type'=>'FAQPage','@id'=>\App\Services\PublicSeo::url('/faq').'#faq','mainEntity'=>$faqs->map(fn($f)=>['@type'=>'Question','name'=>$f->title,'acceptedAnswer'=>['@type'=>'Answer','text'=>\App\Services\SupportBot::present($f->answer)]])->values()->all()]];
 @endphp
-<x-layout :title="$page->title" :description="\App\Services\SeoMeta::pageDescription($page->body)" :schema="$faqSchema">
+<x-layout :title="$searchTitle" :description="$searchDescription" :schema="$faqSchema">
 @php($guide=str_ends_with($page->slug,'-software'))
 <section class="page-intro"><div class="wrap">
 <nav class="crumb-trail" aria-label="Breadcrumb"><a href="/">Home</a><i data-lucide="chevron-right"></i>@if($guide)<a href="/industries">Guides</a><i data-lucide="chevron-right"></i>@endif<span>{{$page->title}}</span></nav>

@@ -236,7 +236,7 @@ class SupportCenterTest extends TestCase
     {
         $this->seed();
         $this->get('/help')->assertOk()->assertSee('How can we help you today?')->assertSee('Account and sign-in')->assertSee('/support/whatsapp?from=help', false);
-        $this->get('/help?q=password')->assertOk()->assertSee('How do I reset my password?')->assertHeader('X-Robots-Tag', 'noindex, follow')->assertSee('<link rel="canonical" href="https://utilitiestools.online/help">', false);
+        $this->get('/help?q=password')->assertOk()->assertSee('How do I reset my password?')->assertHeader('X-Robots-Tag', 'noindex, follow')->assertSee('<link rel="canonical" href="https://utilityspacetool.online/help">', false);
         $this->get('/help?q='.str_repeat('x', 121))->assertRedirect();
         $article = $this->get('/help/account/reset-password')->assertOk()->assertSee('How do I reset my password?');
         preg_match('/<script type="application\/ld\+json">(.+?)<\/script>/s', $article->getContent(), $json);
@@ -275,10 +275,10 @@ class SupportCenterTest extends TestCase
         $this->post('/platform/seo/page', ['path' => '/pricing', 'title' => str_repeat('t', 71)])->assertSessionHasErrors('title');
 
         auth()->logout();
-        $this->get('/pricing')->assertSee('<title>Shop software prices in Pakistan · Utility Businesses</title>', false)->assertSee('content="https://utilitiestools.online/mark.svg"', false);
+        $this->get('/pricing')->assertSee('<title>Shop software prices in Pakistan · Utility Businesses</title>', false)->assertSee('content="https://utilityspacetool.online/mark.svg"', false);
         $this->get('/about')->assertHeader('X-Robots-Tag', 'noindex, follow')->assertSee('<meta name="robots" content="noindex, follow">', false);
-        $this->get('/features')->assertSee('<link rel="canonical" href="https://utilitiestools.online/pricing">', false);
-        $this->get('/sitemap.xml')->assertDontSee('online/about<', false)->assertSee('online/pricing<', false);
+        $this->get('/features')->assertSee('<link rel="canonical" href="https://utilityspacetool.online/pricing">', false);
+        $this->get('/sitemap.xml')->assertDontSee('online/about<', false)->assertDontSee('online/features<', false)->assertSee('online/pricing<', false);
 
         $this->actingAs($super)->get('/platform/seo')->assertOk()->assertSee('Hidden from search engines')->assertSee('Shop software prices in Pakistan');
         $global = ['seo_site_name' => 'Utility Businesses', 'seo_default_description' => 'Inventory, invoices and customer khata for shops and small businesses in Pakistan.'];

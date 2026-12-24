@@ -14,6 +14,7 @@ $title=$seo['title']??null?:$title;
 $description=Str::squish($seo['description']??null?:$description);
 $noindex=$noindex||!empty($seo['noindex']);
 $site=\App\Services\SupportSettings::get('seo_site_name');
+$documentTitle=request()->is('/') ? $site.' · '.$title : $title.' · '.$site;
 $ogImage=$seo['og_image']??null?:($article['image']??null?:(\App\Services\SupportSettings::get('seo_og_image')?:null));
 if($ogImage&&str_starts_with($ogImage,'/'))$ogImage=\App\Services\PublicSeo::url($ogImage);
 $verification=$private?'':\App\Services\SupportSettings::get('seo_google_verification');
@@ -26,7 +27,7 @@ $currentBusiness=$member?->tenant;
 @endphp
 <!doctype html><html lang="en-PK"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{{ $title }} · {{ $site }}</title><meta name="description" content="{{ $description }}">
+<title>{{ $documentTitle }}</title><meta name="description" content="{{ $description }}">
 <meta name="theme-color" content="#07110e">
 @if($private)
 <meta name="robots" content="noindex, nofollow">

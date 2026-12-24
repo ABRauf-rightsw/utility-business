@@ -80,3 +80,6 @@ Each gate depends on verification of its predecessor. Unchecked items are outsta
 
 ## Market business seeding
 - [x] MarketBusinessSeeder supersedes LiveDemoSeeder. Standard businesses use normal owner, inventory, invoice, payment and Khata flows. A separate list of generated IDs supports repeat runs and cleanup. Legacy demo cleanup remains available. See TESTING.md for local verification.
+
+## Production search visibility
+- [x] Updated the domain, public metadata, sitemap filtering, structured data, internal links and Digital Khata guide. Local checks are recorded in TESTING.md. Deployment and Google Search Console verification remain pending.

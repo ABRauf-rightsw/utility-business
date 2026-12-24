@@ -131,3 +131,8 @@ Both suites passed 20 tests and 303 assertions each. Coverage includes metadata-
 - To remove these seeded accounts including all subsequent data and uploads, use market:clear and enter DELETE SEEDED BUSINESSES. Existing demo:clear applies only to legacy demo IDs. No existing businesses are converted or overwritten.
 - Built Vite assets and ran Pint. The PHP 8.3 SQLite suite passed 75 tests with 1,885 assertions, including two-business access, idempotence, document links, ordinary ledger delete protection, legacy command isolation and confirmed cleanup.
 - Full isolated SQLite seed with reduced bcrypt rounds created 120 owners and tenants, zero demo markers, 2,880 products, 6,480 stock movements, 720 receipts, 1,440 invoices, 960 payments, 1,440 Khata accounts and 3,840 entries. SQL checks found zero mismatches for stock vs movements, ledger balances vs signed entries, unpaid balances vs linked charges, or receipts missing linked charges. No cPanel data changed. This revision was not run against MariaDB.
+
+## Production search visibility
+- Before deployment, HTTPS requests to the homepage, robots.txt and sitemap.xml returned 200 but pointed at the previous host. HTTP and www also served duplicate homepages.
+- Local Apache 2.4 check using the shipped public/.htaccess and robots.txt returned 301 for production HTTP and both www variants. The redirect retained the path and query. Forwarded HTTPS on utilityspacetool.online and both localhost requests returned 200.
+- Vite and Pint passed. PHP 8.3 SQLite suite passed 76 tests with 1,897 assertions. Checked sitemap destinations, canonical tags, offer URLs, brand markup, admin overrides, noindex paths and Khata copy. No remote deployment or Search Console change was made.

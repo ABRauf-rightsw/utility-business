@@ -136,3 +136,7 @@ Both suites passed 20 tests and 303 assertions each. Coverage includes metadata-
 - Before deployment, HTTPS requests to the homepage, robots.txt and sitemap.xml returned 200 but pointed at the previous host. HTTP and www also served duplicate homepages.
 - Local Apache 2.4 check using the shipped public/.htaccess and robots.txt returned 301 for production HTTP and both www variants. The redirect retained the path and query. Forwarded HTTPS on utilityspacetool.online and both localhost requests returned 200.
 - Vite and Pint passed. PHP 8.3 SQLite suite passed 76 tests with 1,897 assertions. Checked sitemap destinations, canonical tags, offer URLs, brand markup, admin overrides, noindex paths and Khata copy. No remote deployment or Search Console change was made.
+
+## LiteSpeed route recovery
+- Live unauthenticated GETs returned LiteSpeed 404 for /platform, /login and /sitemap.xml. Using the index.php prefix returned 302 to login, 200 HTML and 200 XML respectively. Homepage and robots.txt returned 200 with the corrected domain.
+- Removed the Apache expression redirect and verified public/.htaccess matches a8ba58f. A local Apache fixture routed all three paths to index.php and served robots.txt directly. Vite built and SuperAdminSeederTest plus PublicSeoTest passed 6 tests with 522 assertions. Production LiteSpeed and authenticated admin access still need rechecking after deployment. The previous HTTP and www redirect test no longer applies.

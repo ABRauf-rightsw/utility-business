@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Models\AccessGrant;
 use App\Models\Activity;
 use App\Models\Attachment;
 use App\Models\BusinessModel;
@@ -77,7 +78,7 @@ final class LiveDemoCleanup
                 foreach (Product::withTrashed()->lazyById() as $product) {
                     $product->forceDelete();
                 }
-                foreach ([ProductField::class, Activity::class] as $model) {
+                foreach ([ProductField::class, Activity::class, AccessGrant::class] as $model) {
                     foreach ($model::lazyById() as $row) {
                         $row->delete();
                     }

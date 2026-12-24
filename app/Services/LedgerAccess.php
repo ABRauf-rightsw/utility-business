@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Models\AccessGrant;
 use App\Models\LedgerAccount;
 use App\Models\LedgerConfig;
 use App\Models\LedgerEntry;
@@ -22,8 +23,11 @@ class LedgerAccess
         $planId = $tenant->subscription_plan_id;
         if ($planId) {
             $terms = SubscriptionRequest::whereStatus('approved');
-            $effective = (clone $terms)->where('starts_at', '<=', now())->where('ends_at', '>', now())->latest('starts_at')->value('subscription_plan_id');
-            if ($effective || $terms->exists()) {
+            $grants = AccessGrant::whereNotNull('subscription_plan_id');
+            $now = now();
+            $effective = (clone $terms)->where('starts_at', '<=', $now)->where('ends_at', '>', $now)->latest('starts_at')->value('subscription_plan_id')
+                ?? (clone $grants)->where('starts_at', '<=', $now)->where('ends_at', '>', $now)->latest('starts_at')->value('subscription_plan_id');
+            if ($effective || $terms->exists() || $grants->exists()) {
                 $planId = $effective;
             }
         }

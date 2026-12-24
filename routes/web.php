@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\BillingController;
 use App\Http\Controllers\BlogController;
+use App\Http\Controllers\BusinessAccessController;
 use App\Http\Controllers\CatalogController;
 use App\Http\Controllers\CatalogSettingsController;
 use App\Http\Controllers\DigitalKhataController;
@@ -132,6 +133,8 @@ Route::middleware(Headers::class)->group(function () {
             Route::get('/platform/digital-khata', [LedgerAdminController::class, 'index'])->middleware('can:billing');
             Route::post('/platform/digital-khata/{scope}/{id}', [LedgerAdminController::class, 'update'])->middleware('can:billing')->whereNumber('id')->whereIn('scope', ['global', 'plan', 'business']);
             Route::prefix('platform')->middleware('can:billing')->controller(BillingController::class)->group(function () {
+                Route::get('/access/{tenant}', [BusinessAccessController::class, 'show'])->whereNumber('tenant');
+                Route::post('/access/{tenant}', [BusinessAccessController::class, 'update'])->whereNumber('tenant');
                 Route::get('/payment-accounts', 'accounts');
                 Route::post('/payment-accounts/{account}', 'save');
                 Route::get('/subscriptions', 'queue');

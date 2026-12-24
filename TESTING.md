@@ -144,3 +144,6 @@ Both suites passed 20 tests and 303 assertions each. Coverage includes metadata-
 ## Digital Khata statement layout
 - Built Vite assets, ran Pint and passed the SQLite suite (76 tests, 1,901 assertions). Customer and vendor statements check that the correction trigger and destination match and that the dialog is outside the table.
 - Headless Chrome on a local synthetic account at 1440, 1156, 768, 390 and 320 CSS pixels showed no horizontal overflow in the statement, page or reversal dialog. Opened the payment action, checked its form target and dismissed it with Escape. Reviewed mobile and desktop captures. No production data or schema changes.
+
+## Super admin business access
+Local Vite build and Laravel Pint completed. PHPUnit passed 79 tests with 1,966 assertions. Subscription and market tests cover business isolation, authorization, stale submissions, pending transfers, trial resets, scheduled plans, ledger permissions, transfer history and cleanup of grants on registered test businesses. No live database changes.

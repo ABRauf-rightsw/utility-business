@@ -83,3 +83,6 @@ Each gate depends on verification of its predecessor. Unchecked items are outsta
 
 ## Production search visibility
 - [x] Updated the domain, public metadata, sitemap filtering, structured data, internal links and Digital Khata guide. Local checks are recorded in TESTING.md. Deployment and Google Search Console verification remain pending.
+
+## Super admin business access
+Approved businesses with verified, enabled owners can receive a 14-day trial reset or a published PKR plan from Manage access. Terms queue after existing access. Pending transfers require review first. Grants are audited separately from payments and preserve the current ledger rules until the next term begins. Deploy with the access_grants migration before serving requests.

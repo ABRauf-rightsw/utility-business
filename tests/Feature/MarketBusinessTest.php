@@ -83,10 +83,17 @@ class MarketBusinessTest extends TestCase
             }
             $ctx->clear();
         }
+        $unrelated->platform_role = 'super';
+        $unrelated->save();
+        $path = '/platform/access/'.$demo->tenant_id;
+        $version = $this->actingAs($unrelated)->get($path)->assertOk()->viewData('version');
+        $this->post($path, ['version' => $version, 'access' => 'trial', 'reason' => 'Test renewal', 'confirm' => 1])->assertSessionHasNoErrors();
+        $this->assertDatabaseCount('access_grants', 1);
+        $this->post('/logout');
         $this->artisan('market:clear')->expectsQuestion('Type DELETE SEEDED BUSINESSES to continue', 'no')->assertFailed();
         $this->assertDatabaseCount('seeded_businesses', 2);
         $this->artisan('market:clear')->expectsQuestion('Type DELETE SEEDED BUSINESSES to continue', 'DELETE SEEDED BUSINESSES')->assertSuccessful();
-        foreach (['seeded_businesses', 'invoices', 'products', 'ledger_entries', 'ledger_accounts', 'stock_movements', 'activities'] as $table) {
+        foreach (['seeded_businesses', 'invoices', 'products', 'ledger_entries', 'ledger_accounts', 'stock_movements', 'activities', 'access_grants'] as $table) {
             $this->assertDatabaseCount($table, 0);
         }
         $this->assertDatabaseCount('users', 1);

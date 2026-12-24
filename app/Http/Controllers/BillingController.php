@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\AccessGrant;
 use App\Models\Activity;
 use App\Models\Membership;
 use App\Models\PaymentAccount;
@@ -43,6 +44,7 @@ class BillingController
             'plans' => SubscriptionPlan::published(),
             'accounts' => PaymentAccount::whereActive(true)->orderBy('id')->get(),
             'pending' => SubscriptionRequest::whereStatus('pending')->exists(),
+            'grants' => AccessGrant::latest('id')->paginate(10, ['id', 'label', 'starts_at', 'ends_at'], 'access_page')->withQueryString(),
             'history' => SubscriptionRequest::latest('id')->paginate(10)]);
     }
 

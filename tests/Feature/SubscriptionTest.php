@@ -6,6 +6,8 @@ use App\Models\PaymentAccount;
 use App\Models\SubscriptionPlan;
 use App\Models\Tenant;
 use App\Models\User;
+use App\Services\LedgerAccess;
+use App\TenantContext;
 use Illuminate\Support\Facades\DB;
 use Tests\TestCase;
 
@@ -41,6 +43,103 @@ class SubscriptionTest extends TestCase
     private function transfer(int $months = 1): array
     {
         return ['plan' => SubscriptionPlan::whereMonths($months)->firstOrFail()->option(), 'account' => PaymentAccount::firstOrFail()->option(), 'paid_on' => now('Asia/Karachi')->toDateString(), 'reference' => 'TEST-2345'];
+    }
+
+    private function change(int $id, string $option): array
+    {
+        $page = $this->get('/platform/access/'.$id)->assertOk();
+
+        return ['version' => $page->viewData('version'), 'access' => $option, 'reason' => 'Support adjustment', 'confirm' => 1];
+    }
+
+    public function test_admin_resets_expired_access_and_assigns_a_plan_without_recording_a_transfer(): void
+    {
+        $this->freezeSecond();
+        $owner = $this->business();
+        $other = $this->business();
+        $this->travel(3)->days();
+        $admin = User::factory()->create(['platform_role' => 'super']);
+        $this->asUser($admin);
+        $this->get('/platform?search='.urlencode($owner->email))->assertOk()->assertSee('/platform/access/1')->assertDontSee('/platform/access/2');
+        $reset = $this->change(1, 'trial');
+        $this->post('/platform/access/1', $reset + ['user_id' => $other->id, 'tenant_id' => 2])->assertSessionHasNoErrors();
+        $this->assertTrue(Tenant::find(1)->expires_at->eq(now()->addDays(14)));
+        $this->assertFalse(Tenant::find(2)->available());
+        $this->assertDatabaseHas('access_grants', ['tenant_id' => 1, 'user_id' => $admin->id, 'subscription_plan_id' => null]);
+        $this->post('/platform/access/1', $reset)->assertSessionHasErrors('access');
+        $plan = SubscriptionPlan::whereMonths(6)->firstOrFail();
+        $grant = $this->change(2, $plan->option());
+        $this->post('/platform/access/2', $grant)->assertSessionHasNoErrors();
+        $this->assertTrue(Tenant::find(2)->expires_at->eq(now('Asia/Karachi')->addMonthsNoOverflow(6)));
+        $this->post('/platform/access/2', $grant)->assertSessionHasErrors('access');
+        $this->post('/platform/access/2', $this->change(2, 'trial'))->assertSessionHasErrors('access');
+        $this->assertDatabaseCount('subscription_requests', 0);
+        $this->assertDatabaseCount('access_grants', 2);
+        $this->assertDatabaseHas('activities', ['tenant_id' => 2, 'user_id' => $admin->id]);
+        $this->asUser($owner);
+        $this->get('/workspace/1')->assertOk();
+        $this->get('/workspace/1/subscription')->assertSee('14-day trial reset')->assertDontSee('Support adjustment');
+        $this->asUser($other);
+        $this->get('/workspace/2/subscription')->assertSee('Access granted by admin')->assertDontSee('14-day trial reset');
+        $this->get('/workspace/1/subscription')->assertNotFound();
+    }
+
+    public function test_only_super_admin_can_grant_current_plans_to_approved_unrelated_businesses(): void
+    {
+        $owner = $this->business();
+        $this->business('pending');
+        $this->business('suspended');
+        $path = '/platform/access/1';
+        foreach ([$owner, User::factory()->create(['platform_role' => 'reviewer'])] as $user) {
+            $this->asUser($user);
+            $this->get($path)->assertForbidden();
+            $this->post($path, [])->assertForbidden();
+        }
+        $this->asUser(User::factory()->create(['platform_role' => 'super']));
+        $plan = SubscriptionPlan::firstOrFail();
+        $grant = $this->change(1, $plan->option());
+        $this->post($path, ['confirm' => 0] + $grant)->assertSessionHasErrors('confirm');
+        $this->post($path, ['reason' => ''] + $grant)->assertSessionHasErrors('reason');
+        $plan->active = false;
+        $plan->save();
+        $this->post($path, $grant)->assertSessionHasErrors('access');
+        foreach ([2, 3] as $id) {
+            $this->post('/platform/access/'.$id, $grant)->assertConflict();
+        }
+        $owner->platform_role = 'super';
+        $owner->save();
+        $this->asUser($owner);
+        $this->post($path, $grant)->assertForbidden();
+        $this->assertDatabaseCount('access_grants', 0);
+    }
+
+    public function test_access_terms_follow_their_dates_and_preserve_verified_transfers(): void
+    {
+        $this->freezeSecond();
+        $owner = $this->business();
+        $admin = $this->setupAccounts();
+        $this->asUser($owner);
+        $this->post('/workspace/1/subscription', $this->transfer())->assertSessionHasNoErrors();
+        $this->asUser($admin);
+        $path = '/platform/access/1';
+        $this->post($path, $this->change(1, 'trial'))->assertSessionHasErrors('access');
+        $this->post('/platform/subscriptions/1', ['decision' => 'approved', 'confirmed' => 1, 'amount' => '1000'])->assertSessionHasNoErrors();
+        $prior = Tenant::find(1)->expires_at;
+        $plan = SubscriptionPlan::whereMonths(12)->firstOrFail();
+        $plan->ledger_access = ['exports' => false];
+        $plan->save();
+        $this->post($path, $this->change(1, $plan->option()))->assertSessionHasNoErrors();
+        $this->assertTrue(Tenant::find(1)->expires_at->eq($prior->timezone('Asia/Karachi')->addMonthsNoOverflow(12)));
+        $this->assertDatabaseHas('subscription_requests', ['status' => 'approved', 'received_minor' => 100000]);
+        $this->asUser($owner);
+        $ctx = app(TenantContext::class);
+        $ctx->resolve($owner->id, 1);
+        $this->assertTrue(LedgerAccess::rules(Tenant::find(1))['exports']);
+        $this->travel(4)->days();
+        $this->assertTrue(LedgerAccess::rules(Tenant::find(1))['exports']);
+        $this->travelTo($prior);
+        $this->assertFalse(LedgerAccess::rules(Tenant::find(1))['exports']);
+        $ctx->clear();
     }
 
     public function test_expiry_manual_verification_and_isolation(): void

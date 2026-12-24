@@ -11,12 +11,20 @@ use Illuminate\Support\Facades\Gate;
 
 class PlatformController
 {
-    public function index()
+    public function index(Request $request)
     {
+        $search = $request->validate(['search' => 'nullable|string|max:150'])['search'] ?? '';
+        $applications = Membership::with(['tenant', 'user'])->whereRole('owner');
+        if ($search !== '') {
+            $applications->where(fn ($query) => $query
+                ->whereHas('tenant', fn ($tenant) => $tenant->where('name', 'like', "%{$search}%"))
+                ->orWhereHas('user', fn ($user) => $user->where('email', 'like', "%{$search}%")));
+        }
+
         return view('platform', [
             'counts' => Tenant::selectRaw('status,count(*) as total')->groupBy('status')->pluck('total', 'status'),
             'expired' => Tenant::whereStatus('active')->where('expires_at', '<=', now())->count(),
-            'applications' => Membership::with(['tenant', 'user'])->whereRole('owner')->latest('id')->paginate(20)->withQueryString(),
+            'applications' => $applications->latest('id')->paginate(20)->withQueryString(),
             'pages' => Gate::allows('publish') ? DB::table('pages')->orderBy('slug')->paginate(12, ['*'], 'cms')->withQueryString()->fragment('pages') : []]);
     }
 

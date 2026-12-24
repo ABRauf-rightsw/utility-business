@@ -24,6 +24,13 @@
 <div class="form-actions"><button class="btn large">Submit for verification <i data-lucide="send"></i></button></div></section>
 </form>
 @endif
+@if($grants->count())
+<section class="panel sheet"><div class="sheet-head"><h2>Access granted by admin</h2></div>
+<div class="timeline">@foreach($grants as $grant)
+<article><b>{{$grant->label}}</b><p>{{$grant->starts_at->timezone($tenant->timezone)->format('d M Y H:i')}} – {{$grant->ends_at->timezone($tenant->timezone)->format('d M Y H:i T')}}</p></article>
+@endforeach</div>
+@if($grants->hasPages())<div class="sheet-foot">{{$grants->links()}}</div>@endif</section>
+@endif
 <section class="panel sheet"><div class="sheet-head"><h2 style="font-size:var(--text-md)">Payment history</h2></div>
 <div class="timeline">
 @forelse($history as $row)

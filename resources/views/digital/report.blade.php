@@ -13,7 +13,9 @@ $asOf=in_array($view,['aging','due','open','advance','settled']);
 </x-page-head>
 @include('digital.nav')
 @if($account)
-@php($side=$account->side)
+@php
+$side=$account->side;
+@endphp
 <section class="panel stack">
 <div class="between"><div><small>{{strtoupper($side)}} · #{{$account->id}} · {{$account->active?'Active':'Inactive'}}</small>
 <h2>{{$account->name}}</h2><p>{{implode(' · ',array_filter([$account->company,$account->phone,$account->whatsapp,$account->email,$account->address]))}}</p></div>
@@ -57,27 +59,78 @@ $asOf=in_array($view,['aging','due','open','advance','settled']);
 @foreach(['from','to'] as $field)<label>{{ucfirst($field)}}<input name="{{$field}}" type="date" value="{{request($field)}}"></label>@endforeach
 @endif
 <button class="btn">Apply</button><a class="link" href="{{url()->current()}}">Clear</a></form>@endif
-<section class="panel sheet">
-<div class="dk-summary">@foreach($report['meta']+$report['totals'] as $key=>$n)<span>{{$report['cols'][$key]??$key}} <b>{{$money($n)}}</b></span>@endforeach</div>
-<div class="scroll"><table class="dk-table"><thead><tr>@foreach($report['cols'] as $label)<th>{{$label}}</th>@endforeach<th>Actions</th></tr></thead>
+@php
+$columns=$account ? array_diff_key($report['cols'],array_flip(['id','reference','kind','method'])) : $report['cols'];
+$showActions=$view!=='methods';
+$summary=$report['meta']+$report['totals'];
+if($account) $summary=['Opening'=>$summary['Opening']]+$report['totals']+['Closing'=>$summary['Closing']];
+@endphp
+<section class="panel sheet dk-report">
+@if($summary)
+<div class="dk-totals">
+@foreach($summary as $key=>$n)
+<div class="dk-total" data-metric="{{$key}}">
+<span>{{$report['cols'][$key]??$key}}</span>
+<strong><small>{{$tenant->currency}}</small> {{\App\Services\Ledger::amount($n)}}</strong>
+</div>
+@endforeach
+</div>
+@endif
+<div class="scroll"><table class="dk-table dk-journal {{$account?'dk-statement':''}}" aria-label="{{$report['title']}}">
+<thead><tr>
+@foreach($columns as $key=>$label)
+<th scope="col" @class(['dk-amount'=>in_array($key,$report['money'])])>{{$label}}</th>
+@endforeach
+@if($showActions)<th class="dk-controls" scope="col">Actions</th>@endif
+</tr></thead>
 <tbody>@forelse($rows as $row)
-<tr>@foreach($book->cells($row,$report) as $cell)<td data-label="{{array_values($report['cols'])[$loop->index]}}">{{$cell}}</td>@endforeach
-<td data-label="Actions"><div class="stack-tight">
-@if($row instanceof \App\Models\LedgerEntry && $view!=='methods')
+@php($cells=array_combine(array_keys($report['cols']),$book->cells($row,$report)))
+<tr>
+@foreach($columns as $key=>$label)
+@php($number=in_array($key,$report['money']))
+<td data-label="{{$label}}" data-field="{{$key}}" @class(['dk-amount'=>$number])>
+@if($account && $key==='posted_on')
+<time datetime="{{$cells[$key]}}">{{\Illuminate\Support\Carbon::parse($cells[$key])->format('d M Y')}}</time>
+<small class="dk-subline">#{{$cells['id']}}</small>
+@elseif($account && $key==='description')
+<b>{{$cells[$key]}}</b>
+<div class="dk-subline"><span class="dk-kind" data-kind="{{$row->bucket}}">{{$cells['kind']}}</span>
+@if($row->method){{$cells['method']}}@endif
+@if($row->reference && !str_contains($cells[$key],$row->reference))<span>{{$row->reference}}</span>@endif</div>
+@elseif($account && in_array($key,['credit','paid','adjustments']) && $cells[$key]==='0.00')
+<span class="dk-zero" aria-label="0.00">—</span>
+@else
+{{$cells[$key]}}
+@endif
+</td>
+@endforeach
+@if($showActions)
+<td class="dk-controls" data-label="Actions"><div class="dk-row-tools">
+@if($row instanceof \App\Models\LedgerEntry)
 @if(!$account)<a class="link" href="{{$base}}/account/{{$row->account_id}}">Statement</a>@endif
-@if($row->kind==='payment' && !$receipt)<a class="link" href="{{$base}}/entries/{{$row->id}}/receipt">Receipt</a>@endif
-@if($row->evidence_exists)<a class="link" target="_blank" rel="noopener" href="{{$base}}/entries/{{$row->id}}/evidence">Image</a>@endif
+@if($row->kind==='payment' && !$receipt)<a class="link" href="{{$base}}/entries/{{$row->id}}/receipt"><i data-lucide="receipt"></i>Receipt</a>@endif
+@if($row->evidence_exists)<a class="link" target="_blank" rel="noopener" href="{{$base}}/entries/{{$row->id}}/evidence"><i data-lucide="image"></i>Image</a>@endif
 @if($view==='due'&&!$account)@include('digital.remind',['person'=>$row->account])@endif
 @if(!$row->reversal_exists && !$row->reversal_of && !$row->invoice_id && !$row->receipt_id && !$receipt)
-@can('ledgerReverse',$tenant)<details><summary>Correct / reverse</summary><form class="stack" method="post" action="{{$base}}/entries/{{$row->id}}/reverse">@csrf<input type="hidden" name="request_key" value="{{Str::uuid()}}"><label>Reason<input name="reason" required maxlength="500"></label>@if($row->kind!=='opening')<label>Replacement amount (optional)<input name="corrected" inputmode="decimal"></label><label>New description<input name="corrected_description" maxlength="500"></label><small>Leave amount blank to reverse only. Replacements use the original date.</small>@endif<button class="btn soft">Confirm reversal</button></form></details>@endcan
+@can('ledgerReverse',$tenant)
+<button class="dk-correct" type="button" data-dialog="reverse-{{$row->id}}" aria-haspopup="dialog" aria-label="Correct or reverse entry #{{$row->id}}">
+<i data-lucide="undo-2"></i>{{$row->kind==='opening'?'Reverse':'Correct / reverse'}}
+</button>
+@push('dk-reversals')
+@include('digital.reversal',['entry'=>$row])
+@endpush
+@endcan
 @endif
 @elseif($row instanceof \App\Models\LedgerAccount)
 <a class="link" href="{{$base}}/account/{{$row->id}}">Statement</a>
 @if(in_array($view,['open','aging']))@include('digital.remind',['person'=>$row])@endif
 @endif
-</div></td></tr>
-@empty<tr><td colspan="{{count($report['cols'])+1}}">No entries match this selection.</td></tr>@endforelse</tbody></table></div>
+</div></td>
+@endif
+</tr>
+@empty<tr><td colspan="{{count($columns)+(int)$showActions}}">No entries match this selection.</td></tr>@endforelse</tbody></table></div>
 <div class="sheet-foot">{{$rows->links()}}</div></section>
+@stack('dk-reversals')
 @if($account&&!$receipt)
 @include('digital.quick')
 @can('ledgerSettings',$tenant)@include('digital.party',['party'=>$account])@endcan

@@ -140,3 +140,7 @@ Both suites passed 20 tests and 303 assertions each. Coverage includes metadata-
 ## LiteSpeed route recovery
 - Live unauthenticated GETs returned LiteSpeed 404 for /platform, /login and /sitemap.xml. Using the index.php prefix returned 302 to login, 200 HTML and 200 XML respectively. Homepage and robots.txt returned 200 with the corrected domain.
 - Removed the Apache expression redirect and verified public/.htaccess matches a8ba58f. A local Apache fixture routed all three paths to index.php and served robots.txt directly. Vite built and SuperAdminSeederTest plus PublicSeoTest passed 6 tests with 522 assertions. Production LiteSpeed and authenticated admin access still need rechecking after deployment. The previous HTTP and www redirect test no longer applies.
+
+## Digital Khata statement layout
+- Built Vite assets, ran Pint and passed the SQLite suite (76 tests, 1,901 assertions). Customer and vendor statements check that the correction trigger and destination match and that the dialog is outside the table.
+- Headless Chrome on a local synthetic account at 1440, 1156, 768, 390 and 320 CSS pixels showed no horizontal overflow in the statement, page or reversal dialog. Opened the payment action, checked its form target and dismissed it with Escape. Reviewed mobile and desktop captures. No production data or schema changes.

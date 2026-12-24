@@ -64,7 +64,9 @@ class DigitalKhataTest extends TestCase
             $this->add($id, 'credit', $z, '2024-12-04');
             $entry = $this->add($id, 'payment', $p, '2024-12-05');
             $this->assertSame($balance, $this->balance($id));
-            $this->get($this->url.'/account/'.$id)->assertOk()->assertSee('Market order');
+            $this->get($this->url.'/account/'.$id)->assertOk()->assertSee('Market order')
+                ->assertSee('data-dialog="reverse-'.$entry.'"', false)
+                ->assertSeeInOrder(['</table>', 'id="reverse-'.$entry.'"', 'action="'.$this->url.'/entries/'.$entry.'/reverse"', 'Confirm reversal'], false);
         }
         foreach (['', '/accounts/customer', '/accounts/vendor', '/transactions', '/reminders', '/settings', '/entries/'.$entry.'/receipt'] as $path) {
             $this->get($this->url.$path)->assertOk();

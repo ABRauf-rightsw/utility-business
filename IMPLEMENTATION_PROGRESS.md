@@ -77,3 +77,6 @@ Each gate depends on verification of its predecessor. Unchecked items are outsta
 
 ## Opt-in live market demo
 - [x] Added a separate LiveDemoSeeder, a registry of disposable workspaces and CLI commands for listing logins and confirmed cleanup. See TESTING.md. Production seeding and launch remain operator actions.
+
+## Market business seeding
+- [x] MarketBusinessSeeder supersedes LiveDemoSeeder. Standard businesses use normal owner, inventory, invoice, payment and Khata flows. A separate list of generated IDs supports repeat runs and cleanup. Legacy demo cleanup remains available. See TESTING.md for local verification.

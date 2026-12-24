@@ -2,6 +2,7 @@
 
 use App\Models\BotEvent;
 use App\Models\LiveDemoWorkspace;
+use App\Models\SeededBusiness;
 use App\Models\User;
 use App\Services\LiveDemoCleanup;
 use Illuminate\Support\Facades\Artisan;
@@ -21,6 +22,29 @@ Artisan::command('platform:create {email}', function () {
     $user->save();
     $this->info('Administrator created.');
 })->purpose('Create a trusted platform owner');
+
+Artisan::command('market:logins', function () {
+    foreach (SeededBusiness::with('owner')->orderBy('industry')->get() as $row) {
+        $this->line($row->industry.'  '.$row->owner->email);
+    }
+})->purpose('List the accounts created by MarketBusinessSeeder');
+
+Artisan::command('market:clear', function (LiveDemoCleanup $cleanup) {
+    $rows = SeededBusiness::orderBy('id')->get();
+    if ($rows->isEmpty()) {
+        $this->info('No seeded businesses.');
+
+        return 0;
+    }
+    $this->warn('Permanently delete '.$rows->count().' seeded businesses, including all later transactions and uploads.');
+    if ($this->ask('Type DELETE SEEDED BUSINESSES to continue') !== 'DELETE SEEDED BUSINESSES') {
+        return 1;
+    }
+    foreach ($rows as $row) {
+        $cleanup->remove($row);
+        $this->line('Removed '.$row->industry);
+    }
+})->purpose('Remove businesses created by MarketBusinessSeeder');
 
 Artisan::command('demo:logins', function () {
     foreach (LiveDemoWorkspace::with('owner')->orderBy('industry')->get() as $row) {

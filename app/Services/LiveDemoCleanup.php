@@ -16,6 +16,7 @@ use App\Models\LiveDemoWorkspace;
 use App\Models\Membership;
 use App\Models\Product;
 use App\Models\ProductField;
+use App\Models\SeededBusiness;
 use App\Models\StockMovement;
 use App\Models\StockReceipt;
 use App\Models\SubscriptionRequest;
@@ -36,7 +37,7 @@ final class LiveDemoCleanup
         return app()->runningInConsole() && self::$deleting === $model;
     }
 
-    public function remove(LiveDemoWorkspace $marker): void
+    public function remove(LiveDemoWorkspace|SeededBusiness $marker): void
     {
         if (! app()->runningInConsole()) {
             throw new RuntimeException('CLI only.');
@@ -44,18 +45,18 @@ final class LiveDemoCleanup
         $context = app(TenantContext::class);
         try {
             DB::transaction(function () use ($context, $marker) {
-                $demo = LiveDemoWorkspace::lockForUpdate()->findOrFail($marker->getKey());
+                $demo = $marker::lockForUpdate()->findOrFail($marker->getKey());
                 $owner = User::lockForUpdate()->findOrFail($demo->user_id);
                 $tenant = Tenant::lockForUpdate()->findOrFail($demo->tenant_id);
                 $member = Membership::whereTenantId($tenant->id)->lockForUpdate()->sole();
                 if (! str_ends_with($owner->email, '@example.invalid') || $owner->platform_role !== null
                     || $member->role !== 'owner' || $member->user_id !== $owner->id
                     || Membership::whereUserId($owner->id)->where('tenant_id', '<>', $tenant->id)->exists()) {
-                    throw new RuntimeException('Demo ownership changed. Review memberships before cleanup.');
+                    throw new RuntimeException('Ownership changed. Review memberships before cleanup.');
                 }
                 $context->resolveBilling($owner->id, $tenant->id);
                 if (SubscriptionRequest::exists()) {
-                    throw new RuntimeException('Demo has billing records. Review them before cleanup.');
+                    throw new RuntimeException('Business has billing records. Review them before cleanup.');
                 }
                 $this->attachments($tenant, true);
                 foreach ([LedgerReminder::class, LedgerAllocation::class, LedgerEntry::class, LedgerAccount::class, StockMovement::class, StockReceipt::class, InvoicePayment::class, InvoiceItem::class, Invoice::class] as $model) {

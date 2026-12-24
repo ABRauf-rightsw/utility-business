@@ -10,7 +10,7 @@ $start=$tenant->available() ? $tenant->expires_at : now()->toImmutable();
 <h1>{{$tenant->name}}</h1><p>{{$tenant->industry}} · {{$tenant->city}} · {{$owner->email}}</p></div>
 <x-status :value="$tenant->state()"/>
 </section>
-<section class="panel stack">
+<section class="panel stack access-panel">
 <div class="between"><div><span class="eyebrow">Access until</span><h2>{{$format($tenant->expires_at)}}</h2></div>
 <span class="pill">Latest term · {{$lastPlan?->name ?? 'Trial'}}</span></div>
 @if($pending)
@@ -23,10 +23,9 @@ $start=$tenant->available() ? $tenant->expires_at : now()->toImmutable();
 <fieldset class="stack">
 <legend>Choose one access change</legend>
 @if(!$tenant->available() || !$tenant->subscription_plan_id)
-<label class="choice billing-option">
-<span><input required type="radio" name="access" value="trial"> Reset trial</span>
-<strong>14 days from now</strong>
-<span>Replaces the current expiry with {{$format(now()->addDays(14))}}.</span>
+<label class="choice billing-option trial-option">
+<span><input required type="radio" name="access" value="trial"> Reset trial · 14 days</span>
+<span>Starts now and replaces the current expiry with {{$format(now()->addDays(14))}}.</span>
 </label>
 @else
 <p class="hint">Trial reset is available after all subscription terms expire.</p>
@@ -38,15 +37,15 @@ $start=$tenant->available() ? $tenant->expires_at : now()->toImmutable();
 <label class="choice billing-option">
 <span><input required type="radio" name="access" value="{{$plan->option()}}"> {{$plan->name}}</span>
 <strong>{{$plan->displayPrice()}}</strong>
-<span>Plan price · {{$plan->months}} {{Str::plural('month',$plan->months)}}</span>
-<span>Until {{$format($start->timezone($zone)->addMonthsNoOverflow($plan->months))}}</span>
+<span>{{$plan->months}} {{Str::plural('month',$plan->months)}} of access</span>
+<span class="term-end">Until {{$format($start->timezone($zone)->addMonthsNoOverflow($plan->months))}}</span>
 </label>
 @empty<p>No active subscription plans.</p>@endforelse
 </div>
 </fieldset>
 <label>Reason for change (admin only)<textarea name="reason" maxlength="240" required rows="2" placeholder="Why are you granting this access?">{{old('reason')}}</textarea></label>
 <label class="choice"><input required type="checkbox" name="confirm" value="1"> I confirm this change for {{$tenant->name}}.</label>
-<div class="actions"><button class="btn" type="submit"><i data-lucide="check"></i>Apply access change</button><a class="link" href="/platform#requests">Cancel</a></div>
+<div class="form-actions"><button class="btn" type="submit"><i data-lucide="check"></i>Apply access change</button><a class="link" href="/platform#requests">Cancel</a></div>
 </form>
 @endif
 </section>

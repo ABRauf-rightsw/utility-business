@@ -147,3 +147,6 @@ Both suites passed 20 tests and 303 assertions each. Coverage includes metadata-
 
 ## Super admin business access
 Local Vite build and Laravel Pint completed. PHPUnit passed 79 tests with 1,966 assertions. Subscription and market tests cover business isolation, authorization, stale submissions, pending transfers, trial resets, scheduled plans, ledger permissions, transfer history and cleanup of grants on registered test businesses. No live database changes.
+
+## Responsive access and billing cards
+Vite build and PHPUnit passed (79 tests, 1,966 assertions). Local headless Chrome checked static Laravel test responses with compiled CSS at 320, 390, 768, 1024, 1156 and 1440 CSS pixels for platform, manage access, payment accounts, subscription, dashboard and workspace. No page overflow or horizontal overflow in measured non-table controls and panels. All 60 billing card instances used grid with single-line sample prices and account numbers. Visually checked dark access page with six months selected. These checks exclude live interactions and table internals.
